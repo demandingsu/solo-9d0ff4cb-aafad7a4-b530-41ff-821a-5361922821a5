@@ -1,0 +1,263 @@
+:root {
+  --bg: #f7f3ea;
+  --ink: #23211d;
+  --muted: #7a7468;
+  --accent: #b3541e;
+  --accent-soft: #f4e2d1;
+  --line: #ddd3c2;
+  --toolbar-h: 56px;
+  --pager-h: 64px;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  height: 100%;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Noto Serif CJK SC", "Source Han Serif SC", "Songti SC",
+    "PingFang SC", "Microsoft YaHei", Georgia, "Times New Roman", serif;
+}
+
+body {
+  display: grid;
+  grid-template-rows: var(--toolbar-h) 1fr var(--pager-h);
+  grid-template-columns: 100%;
+}
+
+/* ---------- toolbar ---------- */
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 16px;
+  background: #fffdf7;
+  border-bottom: 1px solid var(--line);
+  position: relative;
+  z-index: 20;
+}
+
+.brand {
+  font-weight: 700;
+  font-size: 18px;
+  letter-spacing: 2px;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.group { display: flex; align-items: center; gap: 6px; }
+
+.toolbar label { font-size: 13px; color: var(--muted); }
+
+.toolbar input[type="number"] {
+  width: 84px;
+  padding: 7px 8px;
+  font-size: 15px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+}
+
+button {
+  padding: 8px 14px;
+  font-size: 14px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: #fff;
+  color: var(--ink);
+  cursor: pointer;
+  white-space: nowrap;
+}
+button:hover:not(:disabled) { border-color: var(--accent); color: var(--accent); }
+button:disabled { opacity: .4; cursor: default; }
+button.primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+button.primary:hover:not(:disabled) { background: #97451a; color: #fff; }
+button.ghost { background: transparent; }
+
+.spacer { flex: 1; }
+
+.pos { font-size: 13px; color: var(--muted); white-space: nowrap; }
+.printed-info {
+  font-size: 13px;
+  color: var(--accent);
+  background: var(--accent-soft);
+  padding: 4px 10px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+/* ---------- input panel ---------- */
+.input-panel {
+  position: absolute;
+  top: var(--toolbar-h);
+  left: 0;
+  right: 0;
+  z-index: 15;
+  background: #fffdf7;
+  border-bottom: 1px solid var(--line);
+  padding: 12px 16px;
+  display: none;
+  max-height: 46vh;
+  overflow: auto;
+}
+.input-panel.open { display: block; }
+
+.input-panel .hint {
+  margin: 0 0 8px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.input-panel code {
+  background: var(--accent-soft);
+  padding: 1px 5px;
+  border-radius: 4px;
+}
+
+#sourceText {
+  width: 100%;
+  height: 26vh;
+  min-height: 120px;
+  padding: 10px 12px;
+  font-size: 14px;
+  line-height: 1.6;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  resize: vertical;
+  font-family: ui-monospace, "Cascadia Mono", Menlo, Consolas, monospace;
+  white-space: pre-wrap;
+}
+
+.panel-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+/* ---------- reading area ---------- */
+.reader {
+  position: relative;
+  overflow: hidden;
+  padding: 28px 6vw;
+  min-height: 0;
+}
+
+/* hidden measuring ribbon: same box width & typography as the visible page */
+.ribbon {
+  position: absolute;
+  top: 28px;
+  left: 6vw;
+  right: 6vw;
+  visibility: hidden;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.page {
+  height: 100%;
+  overflow: hidden;
+  font-size: var(--reader-font, 32px);
+  line-height: 1.8;
+}
+
+.ribbon,
+.page {
+  /* identical text metrics are essential for correct pagination */
+  font-size: var(--reader-font, 32px);
+  line-height: 1.8;
+  letter-spacing: normal;
+  word-spacing: normal;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  /* left-aligned: justify would stretch gaps on lines containing very long latin words */
+  text-align: left;
+}
+
+.para {
+  margin: 0 0 .55em;
+  text-indent: 2em;
+}
+.para.blank {
+  text-indent: 0;
+  margin: 0 0 .55em;
+  height: 1em;
+}
+.para:last-child { margin-bottom: 0; }
+
+.ch { white-space: inherit; }
+
+.empty {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted);
+  font-size: .6em;
+}
+
+/* printed-page break marker inside the text */
+.pbreak {
+  display: inline-block;
+  margin: 0 .25em;
+  vertical-align: baseline;
+}
+.pbreak-tag {
+  display: inline-block;
+  font-size: .42em;
+  line-height: 1;
+  padding: .35em .7em;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  border: 1px dashed var(--accent);
+  vertical-align: middle;
+  font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+.pbreak.flash .pbreak-tag {
+  animation: flash 1.6s ease-out;
+}
+@keyframes flash {
+  0%, 30% { background: var(--accent); color: #fff; }
+  100% { background: var(--accent-soft); color: var(--accent); }
+}
+
+/* ---------- pager ---------- */
+.pager {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 0 20px;
+  border-top: 1px solid var(--line);
+  background: #fffdf7;
+}
+.pager-tip { font-size: 12px; color: var(--muted); }
+
+/* ---------- toast ---------- */
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: calc(var(--pager-h) + 18px);
+  transform: translateX(-50%) translateY(10px);
+  background: rgba(35, 33, 29, .92);
+  color: #fff;
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-size: 15px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .2s, transform .2s;
+  z-index: 50;
+}
+.toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+@media (max-width: 720px) {
+  .pager-tip, .printed-info { display: none; }
+  .toolbar { gap: 8px; padding: 0 8px; }
+  .brand { font-size: 15px; }
+}

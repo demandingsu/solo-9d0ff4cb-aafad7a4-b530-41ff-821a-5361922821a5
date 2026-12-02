@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>大字共读 · 纸书页号跳读</title>
+  <link rel="stylesheet" href="/static/css/reader.css">
+</head>
+<body>
+  <header class="toolbar">
+    <div class="brand">大字共读</div>
+
+    <div class="group jump-group">
+      <label for="jumpInput">纸书页号</label>
+      <input id="jumpInput" type="number" min="1" inputmode="numeric" placeholder="如 12">
+      <button id="btnJump" class="primary">跳到该页首字</button>
+    </div>
+
+    <div class="group font-group">
+      <button id="btnFontMinus" aria-label="缩小字号">A−</button>
+      <button id="btnFontPlus" aria-label="放大字号">A+</button>
+    </div>
+
+    <button id="btnToggleInput" class="ghost">粘贴 / 更换文本</button>
+
+    <div class="spacer"></div>
+    <div id="printedInfo" class="printed-info"></div>
+    <div id="pos" class="pos">未载入文本</div>
+  </header>
+
+  <section id="inputPanel" class="input-panel">
+    <p class="hint">
+      粘贴按纸书页号分段的纯文本。纸书页号单独占一行，写法任选：
+      <code>【p12】</code>、<code>[12]</code>、<code>第12页</code>、<code>p12</code>。
+      支持中英文混排。
+    </p>
+    <textarea id="sourceText" spellcheck="false"
+      placeholder="【p1】&#10;第一段正文……&#10;【p2】&#10;第二段正文……"></textarea>
+    <div class="panel-actions">
+      <button id="btnSample" class="ghost">载入示例文本（中英文混排）</button>
+      <button id="btnLoad" class="primary">开始阅读</button>
+    </div>
+  </section>
+
+  <main id="reader" class="reader" style="--reader-font: 32px;">
+    <div id="ribbon" class="ribbon" aria-hidden="true"></div>
+    <div id="page" class="page">
+      <div class="empty">粘贴按纸书页号分段的文本后开始阅读</div>
+    </div>
+  </main>
+
+  <footer class="pager">
+    <button id="btnPrev">← 上一屏（← / PageUp）</button>
+    <span class="pager-tip">空格 / → 下一屏；翻页正文不重不漏</span>
+    <button id="btnNext">下一屏（→ / 空格）→</button>
+  </footer>
+
+  <div id="toast" class="toast" role="status"></div>
+
+  <script src="/static/js/core.js"></script>
+  <script src="/static/js/reader.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+【p1】
+共读说明：本示例按纸书页码分段。领读人报出页码后，在页面顶部输入该页码，即可直接从该页首字读起，不需要等待前文逐页翻完。
+This chapter mixes Chinese and English freely, for example words like reading、typography and pagination 出现在同一段落中。排版时英文按单词断行，中文按字符断行，两种规则同时生效。
+
+【p2】
+第二页以一个新的段落开始。清晨的图书馆里没有声音，只有翻页时纸张轻轻相碰的响动。The morning light crossed the long table and rested on an open book. 领读人说："我们从第十二页开始。"
+注意本页中间有一行纸书页码标记，它标出下一页的首字位置。
+
+[p3]
+第三页首字是一个"三"字。To be, or not to be——that is the question. 这句英文与后面的中文同处一段：是否应当默默地忍受命运的箭雨，还是挺身反抗人世无涯的苦难？
+The quick brown fox jumps over the lazy dog. 敏捷的棕色狐狸跳过那只懒狗。两句说的是同一件事，语言不同，节奏也不同。
+
+第4页
+第四页采用"第4页"这种中文写法，同样可以被识别。1234567890 numbers and 标点符号，punc—tuation，都应正常显示。
+A very long English word such as pneumonoultramicroscopicsilicovolcanoconiosis should wrap by breaking rather than overflowing the reading box, 即使它长得离谱。
+
+【p5】
+最后一页。共读结束时，每个人看到的屏幕页可能不同，因为字号和窗口大小各自有别；但只要输入同一个纸书页码，大家都会落到同一个首字上。
+Happy reading, and see you next time. 下次共读再会。
