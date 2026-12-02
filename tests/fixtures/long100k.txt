@@ -1,0 +1,839 @@
+【p1】
+Resize the window or change the font size and the book is re-paginated around the anchor. 1234567890前后翻屏的区间首尾相接，既不重复也不遗漏，折返时回到完全相同的那一屏。大字排版让老年读者也能轻松辨认，行距舒展，段落之间留出呼吸的空隙。 99.9%技术应当隐身在阅读之后：读者只关心文字，不关心测量了多少节点。
+排版引擎根据阅读区的实际宽高连续分屏，窗口一变，所有屏界都可以重算。No full-text measurement is required before the first screen can be shown.纸书换页标记嵌在正文流中，一屏可以跨过两个纸书页，标记照常出现。 99.9%
+No full-text measurement is required before the first screen can be shown.
+测量层的字符节点有上限，用过的节点及时释放，已算出的屏界却仍然保留。Numbers like 20261202 and symbols like p12 are recognized as printed page markers.图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声。标点符号与数字同样占用字宽，混排时需要让浏览器处理真实的断行机会，关键词 pagination、layout、anchor 依次出现。
+
+阅读不是赛跑，不必急着翻到最后；每一屏都值得慢慢读完，reading 与 typography 同在一行。 numbers 42
+Mixed Chinese and English text wraps by characters for CJK and by words for Latin.The measurement ribbon uses the same width, font and line-height as the visible reading area.Typography matters: line height, letter spacing and paragraph gaps all change the screen count. v2.1.0她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方。 OCR—校对
+Numbers like 20261202 and symbols like p12 are recognized as printed page markers.他习惯用铅笔在页边写下疑问，多年以后那些疑问比正文更能唤起记忆。
+
+The morning light crossed the long wooden table and rested on an open book.测量层的字符节点有上限，用过的节点及时释放，已算出的屏界却仍然保留，reading 与 typography 同在一行。Good software disappears into the activity it supports; here the activity is reading. v2.1.0阅读不是赛跑，不必急着翻到最后；每一屏都值得慢慢读完（参见第 12 章，figure-3 与 table_2）。
+纸书换页标记嵌在正文流中，一屏可以跨过两个纸书页，标记照常出现，编号 2026 与页码 037 也混在其中。
+Page 2
+清晨的阳光透过窗棂落在摊开的书页上，字迹在柔光里显得格外清晰。
+The API serves only the sample text; the manuscript never leaves the browser.The quick brown fox jumps over the lazy dog while the reader turns the page. numbers 42The chapter ended with a quiet sentence about reading together aloud. 99.9%
+The chapter ended with a quiet sentence about reading together aloud.这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流，reading 与 typography 同在一行。Mixed Chinese and English text wraps by characters for CJK and by words for Latin.The API serves only the sample text; the manuscript never leaves the browser. 1234567890
+技术应当隐身在阅读之后：读者只关心文字，不关心测量了多少节点，reading 与 typography 同在一行。 99.9%
+Deterministic layout means that going forward and back reproduces the exact same screen.前后翻屏的区间首尾相接，既不重复也不遗漏，折返时回到完全相同的那一屏。
+阅读不是赛跑，不必急着翻到最后；每一屏都值得慢慢读完。
+标点符号与数字同样占用字宽，混排时需要让浏览器处理真实的断行机会，reading 与 typography 同在一行。 v2.1.0纸书换页标记嵌在正文流中，一屏可以跨过两个纸书页，标记照常出现。
+中文按字符断行，英文按单词断行，两种规则在同一段落里同时生效，编号 2026 与页码 037 也混在其中。排版引擎根据阅读区的实际宽高连续分屏，窗口一变，所有屏界都可以重算。Readers of all ages benefit from large type and generous spacing on a small screen.标点符号与数字同样占用字宽，混排时需要让浏览器处理真实的断行机会。
+
+远处的钟声敲了七下，读者合上书，却还记得最后一行句子的节奏，reading 与 typography 同在一行。
+[3]
+When the font grows, the anchor character stays visible and the new screen begins at its line start. OCR—校对
+
+测量层的字符节点有上限，用过的节点及时释放，已算出的屏界却仍然保留。A very long word such as pneumonoultramicroscopicsilicovolcanoconiosis breaks instead of overflowing.
+标点符号与数字同样占用字宽，混排时需要让浏览器处理真实的断行机会。 numbers 42清晨的阳光透过窗棂落在摊开的书页上，字迹在柔光里显得格外清晰。
+技术应当隐身在阅读之后：读者只关心文字，不关心测量了多少节点，编号 2026 与页码 037 也混在其中。远处的钟声敲了七下，读者合上书，却还记得最后一行句子的节奏。
+大字排版让老年读者也能轻松辨认，行距舒展，段落之间留出呼吸的空隙，编号 2026 与页码 037 也混在其中。排版引擎根据阅读区的实际宽高连续分屏，窗口一变，所有屏界都可以重算，reading 与 typography 同在一行。No full-text measurement is required before the first screen can be shown.
+Good software disappears into the activity it supports; here the activity is reading.纸书换页标记嵌在正文流中，一屏可以跨过两个纸书页，标记照常出现。 99.9%The API serves only the sample text; the manuscript never leaves the browser. v2.1.0The API serves only the sample text; the manuscript never leaves the browser.
+The API serves only the sample text; the manuscript never leaves the browser.Resize the window or change the font size and the book is re-paginated around the anchor.Good software disappears into the activity it supports; here the activity is reading.The morning light crossed the long wooden table and rested on an open book.
+
+图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声。In a quiet library, the only sound was the soft rustle of pages being turned.这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流。
+他习惯用铅笔在页边写下疑问，多年以后那些疑问比正文更能唤起记忆。标点符号与数字同样占用字宽，混排时需要让浏览器处理真实的断行机会，reading 与 typography 同在一行。
+
+Page 4
+阅读不是赛跑，不必急着翻到最后；每一屏都值得慢慢读完。Mixed Chinese and English text wraps by characters for CJK and by words for Latin.远处的钟声敲了七下，读者合上书，却还记得最后一行句子的节奏。Good software disappears into the activity it supports; here the activity is reading.
+技术应当隐身在阅读之后：读者只关心文字，不关心测量了多少节点。
+Deterministic layout means that going forward and back reproduces the exact same screen.领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文，关键词 pagination、layout、anchor 依次出现。 1234567890排版引擎根据阅读区的实际宽高连续分屏，窗口一变，所有屏界都可以重算。When the font grows, the anchor character stays visible and the new screen begins at its line start. 99.9%
+Typography matters: line height, letter spacing and paragraph gaps all change the screen count.这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流（参见第 12 章，figure-3 与 table_2）。 numbers 42清晨的阳光透过窗棂落在摊开的书页上，字迹在柔光里显得格外清晰（参见第 12 章，figure-3 与 table_2）。 numbers 42按需分页意味着打开长稿时只测量眼前一屏所需的段落，首屏不再等待全文。
+
+阅读不是赛跑，不必急着翻到最后；每一屏都值得慢慢读完。
+标点符号与数字同样占用字宽，混排时需要让浏览器处理真实的断行机会。Readers of all ages benefit from large type and generous spacing on a small screen.这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流（参见第 12 章，figure-3 与 table_2）。测量层的字符节点有上限，用过的节点及时释放，已算出的屏界却仍然保留。 v2.1.0
+Typography matters: line height, letter spacing and paragraph gaps all change the screen count.Typography matters: line height, letter spacing and paragraph gaps all change the screen count. 99.9%排版引擎根据阅读区的实际宽高连续分屏，窗口一变，所有屏界都可以重算。风从半开的窗户吹进来，吹动桌角的稿纸，也吹动了阅读者的思绪，关键词 pagination、layout、anchor 依次出现。 99.9%
+旧书的纸张泛黄，带着一点灰尘与油墨混合的气味，那是时间的味道。 99.9%排版引擎根据阅读区的实际宽高连续分屏，窗口一变，所有屏界都可以重算。 99.9%
+She marked the printed page with a small ribbon and returned to the same sentence tomorrow.按需分页意味着打开长稿时只测量眼前一屏所需的段落，首屏不再等待全文。No full-text measurement is required before the first screen can be shown.
+
+Page 5
+前后翻屏的区间首尾相接，既不重复也不遗漏，折返时回到完全相同的那一屏，编号 2026 与页码 037 也混在其中。 v2.1.0A very long word such as pneumonoultramicroscopicsilicovolcanoconiosis breaks instead of overflowing.改大字号之后，原来屏幕的第一个字依旧留在新屏之内，新屏从它所在行的行首开始。
+旧书的纸张泛黄，带着一点灰尘与油墨混合的气味，那是时间的味道。When the font grows, the anchor character stays visible and the new screen begins at its line start.这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流。 99.9%No full-text measurement is required before the first screen can be shown.
+A bounded measurement layer keeps at most four thousand character nodes at any moment.改大字号之后，原来屏幕的第一个字依旧留在新屏之内，新屏从它所在行的行首开始。
+
+No full-text measurement is required before the first screen can be shown.图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声。图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声。
+他习惯用铅笔在页边写下疑问，多年以后那些疑问比正文更能唤起记忆，编号 2026 与页码 037 也混在其中。阅读不是赛跑，不必急着翻到最后；每一屏都值得慢慢读完，关键词 pagination、layout、anchor 依次出现。按需分页意味着打开长稿时只测量眼前一屏所需的段落，首屏不再等待全文。Good software disappears into the activity it supports; here the activity is reading. 1234567890
+
+排版引擎根据阅读区的实际宽高连续分屏，窗口一变，所有屏界都可以重算。中文按字符断行，英文按单词断行，两种规则在同一段落里同时生效。 numbers 42技术应当隐身在阅读之后：读者只关心文字，不关心测量了多少节点。
+In a quiet library, the only sound was the soft rustle of pages being turned. 1234567890Good software disappears into the activity it supports; here the activity is reading.Resize the window or change the font size and the book is re-paginated around the anchor.
+这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流（参见第 12 章，figure-3 与 table_2）。她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方，编号 2026 与页码 037 也混在其中。大字排版让老年读者也能轻松辨认，行距舒展，段落之间留出呼吸的空隙（参见第 12 章，figure-3 与 table_2）。
+Numbers like 20261202 and symbols like p12 are recognized as printed page markers.他习惯用铅笔在页边写下疑问，多年以后那些疑问比正文更能唤起记忆。In a quiet library, the only sound was the soft rustle of pages being turned. 1234567890A bounded measurement layer keeps at most four thousand character nodes at any moment.
+[p6]
+这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流。Mixed Chinese and English text wraps by characters for CJK and by words for Latin.
+
+阅读不是赛跑，不必急着翻到最后；每一屏都值得慢慢读完。阅读不是赛跑，不必急着翻到最后；每一屏都值得慢慢读完，关键词 pagination、layout、anchor 依次出现。
+这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流，关键词 pagination、layout、anchor 依次出现。 OCR—校对大字排版让老年读者也能轻松辨认，行距舒展，段落之间留出呼吸的空隙。
+大字排版让老年读者也能轻松辨认，行距舒展，段落之间留出呼吸的空隙。 numbers 42图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声，reading 与 typography 同在一行。领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文。按需分页意味着打开长稿时只测量眼前一屏所需的段落，首屏不再等待全文。
+图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声，关键词 pagination、layout、anchor 依次出现。The API serves only the sample text; the manuscript never leaves the browser.图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声。远处的钟声敲了七下，读者合上书，却还记得最后一行句子的节奏。
+
+The API serves only the sample text; the manuscript never leaves the browser.No full-text measurement is required before the first screen can be shown. v2.1.0Mixed Chinese and English text wraps by characters for CJK and by words for Latin.
+这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流。 99.9%改大字号之后，原来屏幕的第一个字依旧留在新屏之内，新屏从它所在行的行首开始。Pagination on demand measures only the paragraphs needed for the current screen.
+改大字号之后，原来屏幕的第一个字依旧留在新屏之内，新屏从它所在行的行首开始。 99.9%旧书的纸张泛黄，带着一点灰尘与油墨混合的气味，那是时间的味道。 1234567890
+
+The morning light crossed the long wooden table and rested on an open book.大字排版让老年读者也能轻松辨认，行距舒展，段落之间留出呼吸的空隙。A very long word such as pneumonoultramicroscopicsilicovolcanoconiosis breaks instead of overflowing. v2.1.0
+p7
+The quick brown fox jumps over the lazy dog while the reader turns the page. v2.1.0The measurement ribbon uses the same width, font and line-height as the visible reading area.清晨的阳光透过窗棂落在摊开的书页上，字迹在柔光里显得格外清晰。 numbers 42The API serves only the sample text; the manuscript never leaves the browser.
+清晨的阳光透过窗棂落在摊开的书页上，字迹在柔光里显得格外清晰。 OCR—校对图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声。这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流，reading 与 typography 同在一行。 v2.1.0
+Readers of all ages benefit from large type and generous spacing on a small screen. v2.1.0The API serves only the sample text; the manuscript never leaves the browser. 1234567890按需分页意味着打开长稿时只测量眼前一屏所需的段落，首屏不再等待全文（参见第 12 章，figure-3 与 table_2）。按需分页意味着打开长稿时只测量眼前一屏所需的段落，首屏不再等待全文。
+中文按字符断行，英文按单词断行，两种规则在同一段落里同时生效，编号 2026 与页码 037 也混在其中。 numbers 42The API serves only the sample text; the manuscript never leaves the browser. 1234567890
+前后翻屏的区间首尾相接，既不重复也不遗漏，折返时回到完全相同的那一屏。
+技术应当隐身在阅读之后：读者只关心文字，不关心测量了多少节点。
+旧书的纸张泛黄，带着一点灰尘与油墨混合的气味，那是时间的味道。
+Numbers like 20261202 and symbols like p12 are recognized as printed page markers.
+A very long word such as pneumonoultramicroscopicsilicovolcanoconiosis breaks instead of overflowing.When the font grows, the anchor character stays visible and the new screen begins at its line start. 1234567890The measurement ribbon uses the same width, font and line-height as the visible reading area.
+【8】
+Typography matters: line height, letter spacing and paragraph gaps all change the screen count.
+改大字号之后，原来屏幕的第一个字依旧留在新屏之内，新屏从它所在行的行首开始。
+
+改大字号之后，原来屏幕的第一个字依旧留在新屏之内，新屏从它所在行的行首开始，关键词 pagination、layout、anchor 依次出现。
+阅读不是赛跑，不必急着翻到最后；每一屏都值得慢慢读完。A very long word such as pneumonoultramicroscopicsilicovolcanoconiosis breaks instead of overflowing. v2.1.0阅读不是赛跑，不必急着翻到最后；每一屏都值得慢慢读完。大字排版让老年读者也能轻松辨认，行距舒展，段落之间留出呼吸的空隙。
+前后翻屏的区间首尾相接，既不重复也不遗漏，折返时回到完全相同的那一屏（参见第 12 章，figure-3 与 table_2）。The API serves only the sample text; the manuscript never leaves the browser.她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方，reading 与 typography 同在一行。 OCR—校对
+远处的钟声敲了七下，读者合上书，却还记得最后一行句子的节奏。 numbers 42测量层的字符节点有上限，用过的节点及时释放，已算出的屏界却仍然保留。标点符号与数字同样占用字宽，混排时需要让浏览器处理真实的断行机会。
+标点符号与数字同样占用字宽，混排时需要让浏览器处理真实的断行机会。 99.9%
+测量层的字符节点有上限，用过的节点及时释放，已算出的屏界却仍然保留（参见第 12 章，figure-3 与 table_2）。这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流，关键词 pagination、layout、anchor 依次出现。旧书的纸张泛黄，带着一点灰尘与油墨混合的气味，那是时间的味道，编号 2026 与页码 037 也混在其中。标点符号与数字同样占用字宽，混排时需要让浏览器处理真实的断行机会，reading 与 typography 同在一行。
+She marked the printed page with a small ribbon and returned to the same sentence tomorrow.按需分页意味着打开长稿时只测量眼前一屏所需的段落，首屏不再等待全文（参见第 12 章，figure-3 与 table_2）。
+
+[page 9]
+The measurement ribbon uses the same width, font and line-height as the visible reading area.In a quiet library, the only sound was the soft rustle of pages being turned. numbers 42
+图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声。改大字号之后，原来屏幕的第一个字依旧留在新屏之内，新屏从它所在行的行首开始（参见第 12 章，figure-3 与 table_2）。 99.9%
+领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文。 numbers 42
+The API serves only the sample text; the manuscript never leaves the browser. 99.9%
+这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流。 99.9%这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流（参见第 12 章，figure-3 与 table_2）。Pagination on demand measures only the paragraphs needed for the current screen.
+When the font grows, the anchor character stays visible and the new screen begins at its line start. 99.9%
+风从半开的窗户吹进来，吹动桌角的稿纸，也吹动了阅读者的思绪。 numbers 42
+她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方。Readers of all ages benefit from large type and generous spacing on a small screen.图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声。
+Typography matters: line height, letter spacing and paragraph gaps all change the screen count.
+【p10】
+图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声，编号 2026 与页码 037 也混在其中。改大字号之后，原来屏幕的第一个字依旧留在新屏之内，新屏从它所在行的行首开始。排版引擎根据阅读区的实际宽高连续分屏，窗口一变，所有屏界都可以重算。按需分页意味着打开长稿时只测量眼前一屏所需的段落，首屏不再等待全文，reading 与 typography 同在一行。
+
+她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方。他习惯用铅笔在页边写下疑问，多年以后那些疑问比正文更能唤起记忆，reading 与 typography 同在一行。排版引擎根据阅读区的实际宽高连续分屏，窗口一变，所有屏界都可以重算。 1234567890
+风从半开的窗户吹进来，吹动桌角的稿纸，也吹动了阅读者的思绪。Readers of all ages benefit from large type and generous spacing on a small screen.测量层的字符节点有上限，用过的节点及时释放，已算出的屏界却仍然保留。 numbers 42Typography matters: line height, letter spacing and paragraph gaps all change the screen count.
+A very long word such as pneumonoultramicroscopicsilicovolcanoconiosis breaks instead of overflowing. 99.9%
+排版引擎根据阅读区的实际宽高连续分屏，窗口一变，所有屏界都可以重算。阅读不是赛跑，不必急着翻到最后；每一屏都值得慢慢读完，编号 2026 与页码 037 也混在其中。远处的钟声敲了七下，读者合上书，却还记得最后一行句子的节奏。
+排版引擎根据阅读区的实际宽高连续分屏，窗口一变，所有屏界都可以重算，关键词 pagination、layout、anchor 依次出现。领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文。前后翻屏的区间首尾相接，既不重复也不遗漏，折返时回到完全相同的那一屏，编号 2026 与页码 037 也混在其中。
+这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流，关键词 pagination、layout、anchor 依次出现。The quick brown fox jumps over the lazy dog while the reader turns the page. 1234567890Readers of all ages benefit from large type and generous spacing on a small screen.
+技术应当隐身在阅读之后：读者只关心文字，不关心测量了多少节点。 99.9%Good software disappears into the activity it supports; here the activity is reading.远处的钟声敲了七下，读者合上书，却还记得最后一行句子的节奏。旧书的纸张泛黄，带着一点灰尘与油墨混合的气味，那是时间的味道。
+纸书换页标记嵌在正文流中，一屏可以跨过两个纸书页，标记照常出现。排版引擎根据阅读区的实际宽高连续分屏，窗口一变，所有屏界都可以重算，编号 2026 与页码 037 也混在其中。前后翻屏的区间首尾相接，既不重复也不遗漏，折返时回到完全相同的那一屏。The API serves only the sample text; the manuscript never leaves the browser.
+[p11]
+In a quiet library, the only sound was the soft rustle of pages being turned.
+
+她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方。 OCR—校对
+排版引擎根据阅读区的实际宽高连续分屏，窗口一变，所有屏界都可以重算，关键词 pagination、layout、anchor 依次出现。领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文。按需分页意味着打开长稿时只测量眼前一屏所需的段落，首屏不再等待全文，关键词 pagination、layout、anchor 依次出现。旧书的纸张泛黄，带着一点灰尘与油墨混合的气味，那是时间的味道（参见第 12 章，figure-3 与 table_2）。 numbers 42
+按需分页意味着打开长稿时只测量眼前一屏所需的段落，首屏不再等待全文。排版引擎根据阅读区的实际宽高连续分屏，窗口一变，所有屏界都可以重算。清晨的阳光透过窗棂落在摊开的书页上，字迹在柔光里显得格外清晰。
+Deterministic layout means that going forward and back reproduces the exact same screen.Readers of all ages benefit from large type and generous spacing on a small screen. 1234567890Mixed Chinese and English text wraps by characters for CJK and by words for Latin.
+她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方。改大字号之后，原来屏幕的第一个字依旧留在新屏之内，新屏从它所在行的行首开始。A very long word such as pneumonoultramicroscopicsilicovolcanoconiosis breaks instead of overflowing.The measurement ribbon uses the same width, font and line-height as the visible reading area.
+测量层的字符节点有上限，用过的节点及时释放，已算出的屏界却仍然保留（参见第 12 章，figure-3 与 table_2）。纸书换页标记嵌在正文流中，一屏可以跨过两个纸书页，标记照常出现。
+领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文。She marked the printed page with a small ribbon and returned to the same sentence tomorrow. numbers 42
+When the font grows, the anchor character stays visible and the new screen begins at its line start.The chapter ended with a quiet sentence about reading together aloud.
+【p12】
+The chapter ended with a quiet sentence about reading together aloud. v2.1.0The quick brown fox jumps over the lazy dog while the reader turns the page.
+A bounded measurement layer keeps at most four thousand character nodes at any moment.Every screen interval is half-open: the next screen starts exactly where the previous one ends.A very long word such as pneumonoultramicroscopicsilicovolcanoconiosis breaks instead of overflowing.中文按字符断行，英文按单词断行，两种规则在同一段落里同时生效，关键词 pagination、layout、anchor 依次出现。 99.9%
+When the font grows, the anchor character stays visible and the new screen begins at its line start.The quick brown fox jumps over the lazy dog while the reader turns the page.Deterministic layout means that going forward and back reproduces the exact same screen.
+
+大字排版让老年读者也能轻松辨认，行距舒展，段落之间留出呼吸的空隙。标点符号与数字同样占用字宽，混排时需要让浏览器处理真实的断行机会。 OCR—校对
+
+图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声。The API serves only the sample text; the manuscript never leaves the browser.
+阅读不是赛跑，不必急着翻到最后；每一屏都值得慢慢读完。标点符号与数字同样占用字宽，混排时需要让浏览器处理真实的断行机会。
+这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流。领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文，关键词 pagination、layout、anchor 依次出现。风从半开的窗户吹进来，吹动桌角的稿纸，也吹动了阅读者的思绪。前后翻屏的区间首尾相接，既不重复也不遗漏，折返时回到完全相同的那一屏。
+Numbers like 20261202 and symbols like p12 are recognized as printed page markers.图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声。
+No full-text measurement is required before the first screen can be shown.领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文。 1234567890
+Page 13
+技术应当隐身在阅读之后：读者只关心文字，不关心测量了多少节点，编号 2026 与页码 037 也混在其中。No full-text measurement is required before the first screen can be shown.Mixed Chinese and English text wraps by characters for CJK and by words for Latin. 1234567890
+
+他习惯用铅笔在页边写下疑问，多年以后那些疑问比正文更能唤起记忆。技术应当隐身在阅读之后：读者只关心文字，不关心测量了多少节点。
+阅读不是赛跑，不必急着翻到最后；每一屏都值得慢慢读完。Readers of all ages benefit from large type and generous spacing on a small screen.这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流。
+按需分页意味着打开长稿时只测量眼前一屏所需的段落，首屏不再等待全文。Numbers like 20261202 and symbols like p12 are recognized as printed page markers.改大字号之后，原来屏幕的第一个字依旧留在新屏之内，新屏从它所在行的行首开始。 OCR—校对
+测量层的字符节点有上限，用过的节点及时释放，已算出的屏界却仍然保留。 99.9%大字排版让老年读者也能轻松辨认，行距舒展，段落之间留出呼吸的空隙。纸书换页标记嵌在正文流中，一屏可以跨过两个纸书页，标记照常出现（参见第 12 章，figure-3 与 table_2）。纸书换页标记嵌在正文流中，一屏可以跨过两个纸书页，标记照常出现。
+The measurement ribbon uses the same width, font and line-height as the visible reading area.Readers of all ages benefit from large type and generous spacing on a small screen.
+The chapter ended with a quiet sentence about reading together aloud.
+
+这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流。A very long word such as pneumonoultramicroscopicsilicovolcanoconiosis breaks instead of overflowing.他习惯用铅笔在页边写下疑问，多年以后那些疑问比正文更能唤起记忆（参见第 12 章，figure-3 与 table_2）。领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文（参见第 12 章，figure-3 与 table_2）。
+When the font grows, the anchor character stays visible and the new screen begins at its line start.
+[14]
+前后翻屏的区间首尾相接，既不重复也不遗漏，折返时回到完全相同的那一屏。
+Numbers like 20261202 and symbols like p12 are recognized as printed page markers.No full-text measurement is required before the first screen can be shown.
+
+标点符号与数字同样占用字宽，混排时需要让浏览器处理真实的断行机会。 OCR—校对Pagination on demand measures only the paragraphs needed for the current screen.旧书的纸张泛黄，带着一点灰尘与油墨混合的气味，那是时间的味道（参见第 12 章，figure-3 与 table_2）。A bounded measurement layer keeps at most four thousand character nodes at any moment.
+Mixed Chinese and English text wraps by characters for CJK and by words for Latin. OCR—校对Every screen interval is half-open: the next screen starts exactly where the previous one ends.Deterministic layout means that going forward and back reproduces the exact same screen.
+旧书的纸张泛黄，带着一点灰尘与油墨混合的气味，那是时间的味道。 v2.1.0
+技术应当隐身在阅读之后：读者只关心文字，不关心测量了多少节点，reading 与 typography 同在一行。 1234567890Good software disappears into the activity it supports; here the activity is reading.图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声。 OCR—校对The API serves only the sample text; the manuscript never leaves the browser.
+
+Readers of all ages benefit from large type and generous spacing on a small screen. OCR—校对这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流，编号 2026 与页码 037 也混在其中。The chapter ended with a quiet sentence about reading together aloud.
+The measurement ribbon uses the same width, font and line-height as the visible reading area.
+旧书的纸张泛黄，带着一点灰尘与油墨混合的气味，那是时间的味道，编号 2026 与页码 037 也混在其中。前后翻屏的区间首尾相接，既不重复也不遗漏，折返时回到完全相同的那一屏。
+Page 15
+Every screen interval is half-open: the next screen starts exactly where the previous one ends. OCR—校对这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流。Good software disappears into the activity it supports; here the activity is reading.Readers of all ages benefit from large type and generous spacing on a small screen.
+领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文。旧书的纸张泛黄，带着一点灰尘与油墨混合的气味，那是时间的味道，编号 2026 与页码 037 也混在其中。Numbers like 20261202 and symbols like p12 are recognized as printed page markers.A very long word such as pneumonoultramicroscopicsilicovolcanoconiosis breaks instead of overflowing. 1234567890
+纸书换页标记嵌在正文流中，一屏可以跨过两个纸书页，标记照常出现。 OCR—校对Good software disappears into the activity it supports; here the activity is reading. numbers 42Mixed Chinese and English text wraps by characters for CJK and by words for Latin.中文按字符断行，英文按单词断行，两种规则在同一段落里同时生效。
+Every screen interval is half-open: the next screen starts exactly where the previous one ends.测量层的字符节点有上限，用过的节点及时释放，已算出的屏界却仍然保留。
+Typography matters: line height, letter spacing and paragraph gaps all change the screen count.
+When the font grows, the anchor character stays visible and the new screen begins at its line start. OCR—校对
+Deterministic layout means that going forward and back reproduces the exact same screen.中文按字符断行，英文按单词断行，两种规则在同一段落里同时生效。
+
+大字排版让老年读者也能轻松辨认，行距舒展，段落之间留出呼吸的空隙。旧书的纸张泛黄，带着一点灰尘与油墨混合的气味，那是时间的味道。
+Readers of all ages benefit from large type and generous spacing on a small screen. OCR—校对She marked the printed page with a small ribbon and returned to the same sentence tomorrow.The morning light crossed the long wooden table and rested on an open book.
+Page 16
+When the font grows, the anchor character stays visible and the new screen begins at its line start. OCR—校对Every screen interval is half-open: the next screen starts exactly where the previous one ends. numbers 42他习惯用铅笔在页边写下疑问，多年以后那些疑问比正文更能唤起记忆，reading 与 typography 同在一行。 numbers 42
+这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流，关键词 pagination、layout、anchor 依次出现。
+技术应当隐身在阅读之后：读者只关心文字，不关心测量了多少节点，关键词 pagination、layout、anchor 依次出现。清晨的阳光透过窗棂落在摊开的书页上，字迹在柔光里显得格外清晰，reading 与 typography 同在一行。
+Readers of all ages benefit from large type and generous spacing on a small screen.
+The measurement ribbon uses the same width, font and line-height as the visible reading area. numbers 42The quick brown fox jumps over the lazy dog while the reader turns the page.Numbers like 20261202 and symbols like p12 are recognized as printed page markers.
+大字排版让老年读者也能轻松辨认，行距舒展，段落之间留出呼吸的空隙（参见第 12 章，figure-3 与 table_2）。他习惯用铅笔在页边写下疑问，多年以后那些疑问比正文更能唤起记忆。
+Readers of all ages benefit from large type and generous spacing on a small screen.旧书的纸张泛黄，带着一点灰尘与油墨混合的气味，那是时间的味道。Resize the window or change the font size and the book is re-paginated around the anchor.
+排版引擎根据阅读区的实际宽高连续分屏，窗口一变，所有屏界都可以重算，reading 与 typography 同在一行。Deterministic layout means that going forward and back reproduces the exact same screen. OCR—校对A very long word such as pneumonoultramicroscopicsilicovolcanoconiosis breaks instead of overflowing.中文按字符断行，英文按单词断行，两种规则在同一段落里同时生效。
+In a quiet library, the only sound was the soft rustle of pages being turned. v2.1.0When the font grows, the anchor character stays visible and the new screen begins at its line start.Resize the window or change the font size and the book is re-paginated around the anchor. v2.1.0
+【p17】
+改大字号之后，原来屏幕的第一个字依旧留在新屏之内，新屏从它所在行的行首开始，reading 与 typography 同在一行。她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方，编号 2026 与页码 037 也混在其中。纸书换页标记嵌在正文流中，一屏可以跨过两个纸书页，标记照常出现，编号 2026 与页码 037 也混在其中。阅读不是赛跑，不必急着翻到最后；每一屏都值得慢慢读完。
+
+Mixed Chinese and English text wraps by characters for CJK and by words for Latin.旧书的纸张泛黄，带着一点灰尘与油墨混合的气味，那是时间的味道，编号 2026 与页码 037 也混在其中。 99.9%领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文。Every screen interval is half-open: the next screen starts exactly where the previous one ends.
+The chapter ended with a quiet sentence about reading together aloud.The chapter ended with a quiet sentence about reading together aloud.大字排版让老年读者也能轻松辨认，行距舒展，段落之间留出呼吸的空隙。
+Pagination on demand measures only the paragraphs needed for the current screen. numbers 42按需分页意味着打开长稿时只测量眼前一屏所需的段落，首屏不再等待全文。 99.9%他习惯用铅笔在页边写下疑问，多年以后那些疑问比正文更能唤起记忆。Pagination on demand measures only the paragraphs needed for the current screen.
+She marked the printed page with a small ribbon and returned to the same sentence tomorrow.技术应当隐身在阅读之后：读者只关心文字，不关心测量了多少节点，关键词 pagination、layout、anchor 依次出现。中文按字符断行，英文按单词断行，两种规则在同一段落里同时生效，reading 与 typography 同在一行。领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文。
+前后翻屏的区间首尾相接，既不重复也不遗漏，折返时回到完全相同的那一屏。
+The quick brown fox jumps over the lazy dog while the reader turns the page.Every screen interval is half-open: the next screen starts exactly where the previous one ends. v2.1.0
+这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流，关键词 pagination、layout、anchor 依次出现。Every screen interval is half-open: the next screen starts exactly where the previous one ends.
+中文按字符断行，英文按单词断行，两种规则在同一段落里同时生效，关键词 pagination、layout、anchor 依次出现。排版引擎根据阅读区的实际宽高连续分屏，窗口一变，所有屏界都可以重算。远处的钟声敲了七下，读者合上书，却还记得最后一行句子的节奏。
+
+【p18】
+Numbers like 20261202 and symbols like p12 are recognized as printed page markers. v2.1.0The API serves only the sample text; the manuscript never leaves the browser.The morning light crossed the long wooden table and rested on an open book. 1234567890风从半开的窗户吹进来，吹动桌角的稿纸，也吹动了阅读者的思绪，编号 2026 与页码 037 也混在其中。 v2.1.0
+风从半开的窗户吹进来，吹动桌角的稿纸，也吹动了阅读者的思绪。标点符号与数字同样占用字宽，混排时需要让浏览器处理真实的断行机会。中文按字符断行，英文按单词断行，两种规则在同一段落里同时生效。
+大字排版让老年读者也能轻松辨认，行距舒展，段落之间留出呼吸的空隙。 1234567890她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方（参见第 12 章，figure-3 与 table_2）。 numbers 42Readers of all ages benefit from large type and generous spacing on a small screen. 1234567890
+纸书换页标记嵌在正文流中，一屏可以跨过两个纸书页，标记照常出现，reading 与 typography 同在一行。 1234567890
+Pagination on demand measures only the paragraphs needed for the current screen.这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流。 v2.1.0技术应当隐身在阅读之后：读者只关心文字，不关心测量了多少节点。大字排版让老年读者也能轻松辨认，行距舒展，段落之间留出呼吸的空隙。 99.9%
+她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方。Resize the window or change the font size and the book is re-paginated around the anchor.No full-text measurement is required before the first screen can be shown. v2.1.0前后翻屏的区间首尾相接，既不重复也不遗漏，折返时回到完全相同的那一屏，reading 与 typography 同在一行。
+这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流。 numbers 42
+
+改大字号之后，原来屏幕的第一个字依旧留在新屏之内，新屏从它所在行的行首开始。Numbers like 20261202 and symbols like p12 are recognized as printed page markers. numbers 42She marked the printed page with a small ribbon and returned to the same sentence tomorrow. OCR—校对标点符号与数字同样占用字宽，混排时需要让浏览器处理真实的断行机会，reading 与 typography 同在一行。 99.9%
+大字排版让老年读者也能轻松辨认，行距舒展，段落之间留出呼吸的空隙（参见第 12 章，figure-3 与 table_2）。Typography matters: line height, letter spacing and paragraph gaps all change the screen count.
+【19】
+A very long word such as pneumonoultramicroscopicsilicovolcanoconiosis breaks instead of overflowing. 1234567890
+Pagination on demand measures only the paragraphs needed for the current screen.领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文。
+风从半开的窗户吹进来，吹动桌角的稿纸，也吹动了阅读者的思绪。前后翻屏的区间首尾相接，既不重复也不遗漏，折返时回到完全相同的那一屏。 v2.1.0
+
+Resize the window or change the font size and the book is re-paginated around the anchor. OCR—校对
+The chapter ended with a quiet sentence about reading together aloud.技术应当隐身在阅读之后：读者只关心文字，不关心测量了多少节点，reading 与 typography 同在一行。
+A very long word such as pneumonoultramicroscopicsilicovolcanoconiosis breaks instead of overflowing. 99.9%The morning light crossed the long wooden table and rested on an open book.中文按字符断行，英文按单词断行，两种规则在同一段落里同时生效，reading 与 typography 同在一行。 99.9%
+纸书换页标记嵌在正文流中，一屏可以跨过两个纸书页，标记照常出现。 numbers 42远处的钟声敲了七下，读者合上书，却还记得最后一行句子的节奏。清晨的阳光透过窗棂落在摊开的书页上，字迹在柔光里显得格外清晰，关键词 pagination、layout、anchor 依次出现。In a quiet library, the only sound was the soft rustle of pages being turned.
+清晨的阳光透过窗棂落在摊开的书页上，字迹在柔光里显得格外清晰，reading 与 typography 同在一行。Typography matters: line height, letter spacing and paragraph gaps all change the screen count. v2.1.0
+
+Readers of all ages benefit from large type and generous spacing on a small screen.改大字号之后，原来屏幕的第一个字依旧留在新屏之内，新屏从它所在行的行首开始。中文按字符断行，英文按单词断行，两种规则在同一段落里同时生效。
+p20
+纸书换页标记嵌在正文流中，一屏可以跨过两个纸书页，标记照常出现，reading 与 typography 同在一行。清晨的阳光透过窗棂落在摊开的书页上，字迹在柔光里显得格外清晰，编号 2026 与页码 037 也混在其中。 numbers 42
+
+The API serves only the sample text; the manuscript never leaves the browser.Mixed Chinese and English text wraps by characters for CJK and by words for Latin. 99.9%图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声（参见第 12 章，figure-3 与 table_2）。
+Typography matters: line height, letter spacing and paragraph gaps all change the screen count.他习惯用铅笔在页边写下疑问，多年以后那些疑问比正文更能唤起记忆。技术应当隐身在阅读之后：读者只关心文字，不关心测量了多少节点。
+
+按需分页意味着打开长稿时只测量眼前一屏所需的段落，首屏不再等待全文。中文按字符断行，英文按单词断行，两种规则在同一段落里同时生效。
+Resize the window or change the font size and the book is re-paginated around the anchor.Deterministic layout means that going forward and back reproduces the exact same screen.
+清晨的阳光透过窗棂落在摊开的书页上，字迹在柔光里显得格外清晰。A very long word such as pneumonoultramicroscopicsilicovolcanoconiosis breaks instead of overflowing. OCR—校对
+标点符号与数字同样占用字宽，混排时需要让浏览器处理真实的断行机会，编号 2026 与页码 037 也混在其中。
+大字排版让老年读者也能轻松辨认，行距舒展，段落之间留出呼吸的空隙，关键词 pagination、layout、anchor 依次出现。技术应当隐身在阅读之后：读者只关心文字，不关心测量了多少节点。Every screen interval is half-open: the next screen starts exactly where the previous one ends. 1234567890
+风从半开的窗户吹进来，吹动桌角的稿纸，也吹动了阅读者的思绪。排版引擎根据阅读区的实际宽高连续分屏，窗口一变，所有屏界都可以重算。A bounded measurement layer keeps at most four thousand character nodes at any moment.领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文，编号 2026 与页码 037 也混在其中。
+【p21】
+这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流。Deterministic layout means that going forward and back reproduces the exact same screen.
+图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声。 1234567890中文按字符断行，英文按单词断行，两种规则在同一段落里同时生效。
+
+The morning light crossed the long wooden table and rested on an open book. numbers 42A very long word such as pneumonoultramicroscopicsilicovolcanoconiosis breaks instead of overflowing. 99.9%
+Mixed Chinese and English text wraps by characters for CJK and by words for Latin.图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声，编号 2026 与页码 037 也混在其中。旧书的纸张泛黄，带着一点灰尘与油墨混合的气味，那是时间的味道。大字排版让老年读者也能轻松辨认，行距舒展，段落之间留出呼吸的空隙。
+
+纸书换页标记嵌在正文流中，一屏可以跨过两个纸书页，标记照常出现。 v2.1.0图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声。 99.9%Pagination on demand measures only the paragraphs needed for the current screen.标点符号与数字同样占用字宽，混排时需要让浏览器处理真实的断行机会。
+
+The morning light crossed the long wooden table and rested on an open book. 99.9%按需分页意味着打开长稿时只测量眼前一屏所需的段落，首屏不再等待全文。
+
+纸书换页标记嵌在正文流中，一屏可以跨过两个纸书页，标记照常出现。 1234567890领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文。排版引擎根据阅读区的实际宽高连续分屏，窗口一变，所有屏界都可以重算。 99.9%测量层的字符节点有上限，用过的节点及时释放，已算出的屏界却仍然保留。 1234567890
+领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文。 OCR—校对大字排版让老年读者也能轻松辨认，行距舒展，段落之间留出呼吸的空隙。 1234567890In a quiet library, the only sound was the soft rustle of pages being turned.
+排版引擎根据阅读区的实际宽高连续分屏，窗口一变，所有屏界都可以重算。领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文，reading 与 typography 同在一行。图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声。他习惯用铅笔在页边写下疑问，多年以后那些疑问比正文更能唤起记忆。
+p22
+The API serves only the sample text; the manuscript never leaves the browser.A very long word such as pneumonoultramicroscopicsilicovolcanoconiosis breaks instead of overflowing.清晨的阳光透过窗棂落在摊开的书页上，字迹在柔光里显得格外清晰。
+
+大字排版让老年读者也能轻松辨认，行距舒展，段落之间留出呼吸的空隙，关键词 pagination、layout、anchor 依次出现。 numbers 42Good software disappears into the activity it supports; here the activity is reading.
+领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文。这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流。
+领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文。 v2.1.0
+Typography matters: line height, letter spacing and paragraph gaps all change the screen count.中文按字符断行，英文按单词断行，两种规则在同一段落里同时生效。领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文，reading 与 typography 同在一行。 v2.1.0Typography matters: line height, letter spacing and paragraph gaps all change the screen count.
+前后翻屏的区间首尾相接，既不重复也不遗漏，折返时回到完全相同的那一屏。领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文（参见第 12 章，figure-3 与 table_2）。领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文，关键词 pagination、layout、anchor 依次出现。
+图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声。Deterministic layout means that going forward and back reproduces the exact same screen.
+Readers of all ages benefit from large type and generous spacing on a small screen.
+排版引擎根据阅读区的实际宽高连续分屏，窗口一变，所有屏界都可以重算。Readers of all ages benefit from large type and generous spacing on a small screen.The measurement ribbon uses the same width, font and line-height as the visible reading area.
+
+【23】
+前后翻屏的区间首尾相接，既不重复也不遗漏，折返时回到完全相同的那一屏。
+Typography matters: line height, letter spacing and paragraph gaps all change the screen count.Numbers like 20261202 and symbols like p12 are recognized as printed page markers. 99.9%Good software disappears into the activity it supports; here the activity is reading.标点符号与数字同样占用字宽，混排时需要让浏览器处理真实的断行机会。
+When the font grows, the anchor character stays visible and the new screen begins at its line start.旧书的纸张泛黄，带着一点灰尘与油墨混合的气味，那是时间的味道。 1234567890他习惯用铅笔在页边写下疑问，多年以后那些疑问比正文更能唤起记忆。
+Numbers like 20261202 and symbols like p12 are recognized as printed page markers.按需分页意味着打开长稿时只测量眼前一屏所需的段落，首屏不再等待全文。 1234567890
+她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方。Pagination on demand measures only the paragraphs needed for the current screen.
+
+排版引擎根据阅读区的实际宽高连续分屏，窗口一变，所有屏界都可以重算。排版引擎根据阅读区的实际宽高连续分屏，窗口一变，所有屏界都可以重算。 v2.1.0技术应当隐身在阅读之后：读者只关心文字，不关心测量了多少节点。
+Numbers like 20261202 and symbols like p12 are recognized as printed page markers.领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文。
+Readers of all ages benefit from large type and generous spacing on a small screen.风从半开的窗户吹进来，吹动桌角的稿纸，也吹动了阅读者的思绪。 1234567890A bounded measurement layer keeps at most four thousand character nodes at any moment.
+远处的钟声敲了七下，读者合上书，却还记得最后一行句子的节奏，编号 2026 与页码 037 也混在其中。Readers of all ages benefit from large type and generous spacing on a small screen.
+【24】
+这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流（参见第 12 章，figure-3 与 table_2）。 1234567890标点符号与数字同样占用字宽，混排时需要让浏览器处理真实的断行机会。Readers of all ages benefit from large type and generous spacing on a small screen. 99.9%领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文。
+Typography matters: line height, letter spacing and paragraph gaps all change the screen count.纸书换页标记嵌在正文流中，一屏可以跨过两个纸书页，标记照常出现。 OCR—校对风从半开的窗户吹进来，吹动桌角的稿纸，也吹动了阅读者的思绪，关键词 pagination、layout、anchor 依次出现。 v2.1.0The chapter ended with a quiet sentence about reading together aloud.
+测量层的字符节点有上限，用过的节点及时释放，已算出的屏界却仍然保留，关键词 pagination、layout、anchor 依次出现。中文按字符断行，英文按单词断行，两种规则在同一段落里同时生效。 99.9%
+领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文。Mixed Chinese and English text wraps by characters for CJK and by words for Latin. 99.9%大字排版让老年读者也能轻松辨认，行距舒展，段落之间留出呼吸的空隙，reading 与 typography 同在一行。Readers of all ages benefit from large type and generous spacing on a small screen.
+标点符号与数字同样占用字宽，混排时需要让浏览器处理真实的断行机会。图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声。
+
+A bounded measurement layer keeps at most four thousand character nodes at any moment.
+
+中文按字符断行，英文按单词断行，两种规则在同一段落里同时生效，reading 与 typography 同在一行。
+技术应当隐身在阅读之后：读者只关心文字，不关心测量了多少节点。
+领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文。Every screen interval is half-open: the next screen starts exactly where the previous one ends. 99.9%
+Page 25
+领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文。 1234567890
+The measurement ribbon uses the same width, font and line-height as the visible reading area.阅读不是赛跑，不必急着翻到最后；每一屏都值得慢慢读完，reading 与 typography 同在一行。前后翻屏的区间首尾相接，既不重复也不遗漏，折返时回到完全相同的那一屏，关键词 pagination、layout、anchor 依次出现。纸书换页标记嵌在正文流中，一屏可以跨过两个纸书页，标记照常出现。 1234567890
+Readers of all ages benefit from large type and generous spacing on a small screen.Typography matters: line height, letter spacing and paragraph gaps all change the screen count.标点符号与数字同样占用字宽，混排时需要让浏览器处理真实的断行机会，关键词 pagination、layout、anchor 依次出现。
+
+这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流。大字排版让老年读者也能轻松辨认，行距舒展，段落之间留出呼吸的空隙。When the font grows, the anchor character stays visible and the new screen begins at its line start.
+排版引擎根据阅读区的实际宽高连续分屏，窗口一变，所有屏界都可以重算。她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方。
+
+前后翻屏的区间首尾相接，既不重复也不遗漏，折返时回到完全相同的那一屏。排版引擎根据阅读区的实际宽高连续分屏，窗口一变，所有屏界都可以重算，关键词 pagination、layout、anchor 依次出现。这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流，reading 与 typography 同在一行。The API serves only the sample text; the manuscript never leaves the browser.
+测量层的字符节点有上限，用过的节点及时释放，已算出的屏界却仍然保留。
+她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方，关键词 pagination、layout、anchor 依次出现。Numbers like 20261202 and symbols like p12 are recognized as printed page markers.In a quiet library, the only sound was the soft rustle of pages being turned.按需分页意味着打开长稿时只测量眼前一屏所需的段落，首屏不再等待全文。
+
+When the font grows, the anchor character stays visible and the new screen begins at its line start.测量层的字符节点有上限，用过的节点及时释放，已算出的屏界却仍然保留。A very long word such as pneumonoultramicroscopicsilicovolcanoconiosis breaks instead of overflowing.No full-text measurement is required before the first screen can be shown. numbers 42
+【26】
+Numbers like 20261202 and symbols like p12 are recognized as printed page markers.
+Readers of all ages benefit from large type and generous spacing on a small screen. 99.9%She marked the printed page with a small ribbon and returned to the same sentence tomorrow.Every screen interval is half-open: the next screen starts exactly where the previous one ends. OCR—校对
+
+大字排版让老年读者也能轻松辨认，行距舒展，段落之间留出呼吸的空隙，关键词 pagination、layout、anchor 依次出现。
+
+A very long word such as pneumonoultramicroscopicsilicovolcanoconiosis breaks instead of overflowing. 99.9%风从半开的窗户吹进来，吹动桌角的稿纸，也吹动了阅读者的思绪。 v2.1.0
+领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文，reading 与 typography 同在一行。 numbers 42清晨的阳光透过窗棂落在摊开的书页上，字迹在柔光里显得格外清晰。 OCR—校对
+
+The measurement ribbon uses the same width, font and line-height as the visible reading area.这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流（参见第 12 章，figure-3 与 table_2）。 1234567890
+改大字号之后，原来屏幕的第一个字依旧留在新屏之内，新屏从它所在行的行首开始，reading 与 typography 同在一行。 numbers 42
+The API serves only the sample text; the manuscript never leaves the browser. v2.1.0Pagination on demand measures only the paragraphs needed for the current screen.
+大字排版让老年读者也能轻松辨认，行距舒展，段落之间留出呼吸的空隙。 1234567890领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文。The API serves only the sample text; the manuscript never leaves the browser. 99.9%
+【p27】
+中文按字符断行，英文按单词断行，两种规则在同一段落里同时生效，编号 2026 与页码 037 也混在其中。A bounded measurement layer keeps at most four thousand character nodes at any moment.A bounded measurement layer keeps at most four thousand character nodes at any moment. OCR—校对
+
+他习惯用铅笔在页边写下疑问，多年以后那些疑问比正文更能唤起记忆。The morning light crossed the long wooden table and rested on an open book. numbers 42Typography matters: line height, letter spacing and paragraph gaps all change the screen count.
+
+远处的钟声敲了七下，读者合上书，却还记得最后一行句子的节奏。
+
+标点符号与数字同样占用字宽，混排时需要让浏览器处理真实的断行机会。
+Numbers like 20261202 and symbols like p12 are recognized as printed page markers.领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文。In a quiet library, the only sound was the soft rustle of pages being turned.Good software disappears into the activity it supports; here the activity is reading.
+图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声，reading 与 typography 同在一行。Good software disappears into the activity it supports; here the activity is reading. 1234567890
+纸书换页标记嵌在正文流中，一屏可以跨过两个纸书页，标记照常出现。 OCR—校对排版引擎根据阅读区的实际宽高连续分屏，窗口一变，所有屏界都可以重算，reading 与 typography 同在一行。
+Mixed Chinese and English text wraps by characters for CJK and by words for Latin.
+他习惯用铅笔在页边写下疑问，多年以后那些疑问比正文更能唤起记忆。A very long word such as pneumonoultramicroscopicsilicovolcanoconiosis breaks instead of overflowing.
+第28页
+The morning light crossed the long wooden table and rested on an open book. numbers 42The API serves only the sample text; the manuscript never leaves the browser. v2.1.0她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方。
+清晨的阳光透过窗棂落在摊开的书页上，字迹在柔光里显得格外清晰。她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方。技术应当隐身在阅读之后：读者只关心文字，不关心测量了多少节点。清晨的阳光透过窗棂落在摊开的书页上，字迹在柔光里显得格外清晰。
+图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声，关键词 pagination、layout、anchor 依次出现。
+The morning light crossed the long wooden table and rested on an open book.技术应当隐身在阅读之后：读者只关心文字，不关心测量了多少节点，编号 2026 与页码 037 也混在其中。
+
+风从半开的窗户吹进来，吹动桌角的稿纸，也吹动了阅读者的思绪。
+She marked the printed page with a small ribbon and returned to the same sentence tomorrow.
+A very long word such as pneumonoultramicroscopicsilicovolcanoconiosis breaks instead of overflowing.A very long word such as pneumonoultramicroscopicsilicovolcanoconiosis breaks instead of overflowing.
+领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文，编号 2026 与页码 037 也混在其中。 numbers 42
+In a quiet library, the only sound was the soft rustle of pages being turned. 99.9%
+[page 29]
+Typography matters: line height, letter spacing and paragraph gaps all change the screen count.
+
+按需分页意味着打开长稿时只测量眼前一屏所需的段落，首屏不再等待全文。Typography matters: line height, letter spacing and paragraph gaps all change the screen count.
+远处的钟声敲了七下，读者合上书，却还记得最后一行句子的节奏。 v2.1.0纸书换页标记嵌在正文流中，一屏可以跨过两个纸书页，标记照常出现，reading 与 typography 同在一行。技术应当隐身在阅读之后：读者只关心文字，不关心测量了多少节点。 99.9%
+Typography matters: line height, letter spacing and paragraph gaps all change the screen count.领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文。 numbers 42The morning light crossed the long wooden table and rested on an open book.
+The quick brown fox jumps over the lazy dog while the reader turns the page. 1234567890他习惯用铅笔在页边写下疑问，多年以后那些疑问比正文更能唤起记忆，编号 2026 与页码 037 也混在其中。 OCR—校对
+清晨的阳光透过窗棂落在摊开的书页上，字迹在柔光里显得格外清晰，关键词 pagination、layout、anchor 依次出现。A very long word such as pneumonoultramicroscopicsilicovolcanoconiosis breaks instead of overflowing.旧书的纸张泛黄，带着一点灰尘与油墨混合的气味，那是时间的味道。 v2.1.0她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方。
+阅读不是赛跑，不必急着翻到最后；每一屏都值得慢慢读完。大字排版让老年读者也能轻松辨认，行距舒展，段落之间留出呼吸的空隙，reading 与 typography 同在一行。按需分页意味着打开长稿时只测量眼前一屏所需的段落，首屏不再等待全文。清晨的阳光透过窗棂落在摊开的书页上，字迹在柔光里显得格外清晰。
+她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方。 OCR—校对改大字号之后，原来屏幕的第一个字依旧留在新屏之内，新屏从它所在行的行首开始（参见第 12 章，figure-3 与 table_2）。排版引擎根据阅读区的实际宽高连续分屏，窗口一变，所有屏界都可以重算。
+
+The quick brown fox jumps over the lazy dog while the reader turns the page. OCR—校对The API serves only the sample text; the manuscript never leaves the browser.Readers of all ages benefit from large type and generous spacing on a small screen. 99.9%
+【p30】
+远处的钟声敲了七下，读者合上书，却还记得最后一行句子的节奏。
+风从半开的窗户吹进来，吹动桌角的稿纸，也吹动了阅读者的思绪，reading 与 typography 同在一行。 numbers 42技术应当隐身在阅读之后：读者只关心文字，不关心测量了多少节点，编号 2026 与页码 037 也混在其中。 1234567890
+Typography matters: line height, letter spacing and paragraph gaps all change the screen count. 99.9%Deterministic layout means that going forward and back reproduces the exact same screen.纸书换页标记嵌在正文流中，一屏可以跨过两个纸书页，标记照常出现（参见第 12 章，figure-3 与 table_2）。
+The quick brown fox jumps over the lazy dog while the reader turns the page. OCR—校对A bounded measurement layer keeps at most four thousand character nodes at any moment.
+他习惯用铅笔在页边写下疑问，多年以后那些疑问比正文更能唤起记忆。前后翻屏的区间首尾相接，既不重复也不遗漏，折返时回到完全相同的那一屏（参见第 12 章，figure-3 与 table_2）。The chapter ended with a quiet sentence about reading together aloud.前后翻屏的区间首尾相接，既不重复也不遗漏，折返时回到完全相同的那一屏。
+
+图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声。
+The measurement ribbon uses the same width, font and line-height as the visible reading area.纸书换页标记嵌在正文流中，一屏可以跨过两个纸书页，标记照常出现。 99.9%In a quiet library, the only sound was the soft rustle of pages being turned.改大字号之后，原来屏幕的第一个字依旧留在新屏之内，新屏从它所在行的行首开始，reading 与 typography 同在一行。 numbers 42
+She marked the printed page with a small ribbon and returned to the same sentence tomorrow.Typography matters: line height, letter spacing and paragraph gaps all change the screen count.
+中文按字符断行，英文按单词断行，两种规则在同一段落里同时生效。 1234567890The measurement ribbon uses the same width, font and line-height as the visible reading area. 1234567890
+【p31】
+The API serves only the sample text; the manuscript never leaves the browser. 1234567890
+前后翻屏的区间首尾相接，既不重复也不遗漏，折返时回到完全相同的那一屏（参见第 12 章，figure-3 与 table_2）。她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方。前后翻屏的区间首尾相接，既不重复也不遗漏，折返时回到完全相同的那一屏。大字排版让老年读者也能轻松辨认，行距舒展，段落之间留出呼吸的空隙，reading 与 typography 同在一行。
+这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流（参见第 12 章，figure-3 与 table_2）。A very long word such as pneumonoultramicroscopicsilicovolcanoconiosis breaks instead of overflowing.
+Every screen interval is half-open: the next screen starts exactly where the previous one ends.纸书换页标记嵌在正文流中，一屏可以跨过两个纸书页，标记照常出现，编号 2026 与页码 037 也混在其中。改大字号之后，原来屏幕的第一个字依旧留在新屏之内，新屏从它所在行的行首开始。 v2.1.0大字排版让老年读者也能轻松辨认，行距舒展，段落之间留出呼吸的空隙。
+When the font grows, the anchor character stays visible and the new screen begins at its line start. 1234567890Mixed Chinese and English text wraps by characters for CJK and by words for Latin.远处的钟声敲了七下，读者合上书，却还记得最后一行句子的节奏，reading 与 typography 同在一行。 OCR—校对The API serves only the sample text; the manuscript never leaves the browser.
+The measurement ribbon uses the same width, font and line-height as the visible reading area.
+A bounded measurement layer keeps at most four thousand character nodes at any moment. 1234567890
+
+Typography matters: line height, letter spacing and paragraph gaps all change the screen count. 1234567890前后翻屏的区间首尾相接，既不重复也不遗漏，折返时回到完全相同的那一屏。
+Resize the window or change the font size and the book is re-paginated around the anchor. numbers 42
+p32
+旧书的纸张泛黄，带着一点灰尘与油墨混合的气味，那是时间的味道。远处的钟声敲了七下，读者合上书，却还记得最后一行句子的节奏，编号 2026 与页码 037 也混在其中。The chapter ended with a quiet sentence about reading together aloud.测量层的字符节点有上限，用过的节点及时释放，已算出的屏界却仍然保留。
+按需分页意味着打开长稿时只测量眼前一屏所需的段落，首屏不再等待全文（参见第 12 章，figure-3 与 table_2）。
+改大字号之后，原来屏幕的第一个字依旧留在新屏之内，新屏从它所在行的行首开始，reading 与 typography 同在一行。
+阅读不是赛跑，不必急着翻到最后；每一屏都值得慢慢读完，reading 与 typography 同在一行。
+他习惯用铅笔在页边写下疑问，多年以后那些疑问比正文更能唤起记忆。Deterministic layout means that going forward and back reproduces the exact same screen.清晨的阳光透过窗棂落在摊开的书页上，字迹在柔光里显得格外清晰，编号 2026 与页码 037 也混在其中。
+No full-text measurement is required before the first screen can be shown.The quick brown fox jumps over the lazy dog while the reader turns the page. 99.9%旧书的纸张泛黄，带着一点灰尘与油墨混合的气味，那是时间的味道。 v2.1.0
+The quick brown fox jumps over the lazy dog while the reader turns the page.大字排版让老年读者也能轻松辨认，行距舒展，段落之间留出呼吸的空隙，编号 2026 与页码 037 也混在其中。 numbers 42Pagination on demand measures only the paragraphs needed for the current screen.他习惯用铅笔在页边写下疑问，多年以后那些疑问比正文更能唤起记忆。
+清晨的阳光透过窗棂落在摊开的书页上，字迹在柔光里显得格外清晰。 OCR—校对
+技术应当隐身在阅读之后：读者只关心文字，不关心测量了多少节点。这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流，reading 与 typography 同在一行。The chapter ended with a quiet sentence about reading together aloud.
+[p33]
+Resize the window or change the font size and the book is re-paginated around the anchor. 1234567890When the font grows, the anchor character stays visible and the new screen begins at its line start.The chapter ended with a quiet sentence about reading together aloud.
+Pagination on demand measures only the paragraphs needed for the current screen. OCR—校对领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文，reading 与 typography 同在一行。Pagination on demand measures only the paragraphs needed for the current screen.
+Typography matters: line height, letter spacing and paragraph gaps all change the screen count.改大字号之后，原来屏幕的第一个字依旧留在新屏之内，新屏从它所在行的行首开始，编号 2026 与页码 037 也混在其中。
+A bounded measurement layer keeps at most four thousand character nodes at any moment.排版引擎根据阅读区的实际宽高连续分屏，窗口一变，所有屏界都可以重算。清晨的阳光透过窗棂落在摊开的书页上，字迹在柔光里显得格外清晰，reading 与 typography 同在一行。
+Deterministic layout means that going forward and back reproduces the exact same screen.
+
+改大字号之后，原来屏幕的第一个字依旧留在新屏之内，新屏从它所在行的行首开始。 1234567890她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方。 numbers 42测量层的字符节点有上限，用过的节点及时释放，已算出的屏界却仍然保留。
+她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方。按需分页意味着打开长稿时只测量眼前一屏所需的段落，首屏不再等待全文。
+改大字号之后，原来屏幕的第一个字依旧留在新屏之内，新屏从它所在行的行首开始。
+Good software disappears into the activity it supports; here the activity is reading.
+【p34】
+清晨的阳光透过窗棂落在摊开的书页上，字迹在柔光里显得格外清晰，编号 2026 与页码 037 也混在其中。 v2.1.0
+She marked the printed page with a small ribbon and returned to the same sentence tomorrow.
+图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声。When the font grows, the anchor character stays visible and the new screen begins at its line start.Deterministic layout means that going forward and back reproduces the exact same screen. v2.1.0她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方。
+Numbers like 20261202 and symbols like p12 are recognized as printed page markers.Readers of all ages benefit from large type and generous spacing on a small screen.
+When the font grows, the anchor character stays visible and the new screen begins at its line start.
+
+风从半开的窗户吹进来，吹动桌角的稿纸，也吹动了阅读者的思绪。清晨的阳光透过窗棂落在摊开的书页上，字迹在柔光里显得格外清晰。No full-text measurement is required before the first screen can be shown.
+Pagination on demand measures only the paragraphs needed for the current screen. v2.1.0
+领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文。 1234567890
+前后翻屏的区间首尾相接，既不重复也不遗漏，折返时回到完全相同的那一屏，reading 与 typography 同在一行。 99.9%
+第35页
+No full-text measurement is required before the first screen can be shown.领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文。
+测量层的字符节点有上限，用过的节点及时释放，已算出的屏界却仍然保留。 v2.1.0纸书换页标记嵌在正文流中，一屏可以跨过两个纸书页，标记照常出现，编号 2026 与页码 037 也混在其中。大字排版让老年读者也能轻松辨认，行距舒展，段落之间留出呼吸的空隙，关键词 pagination、layout、anchor 依次出现。
+Numbers like 20261202 and symbols like p12 are recognized as printed page markers.
+测量层的字符节点有上限，用过的节点及时释放，已算出的屏界却仍然保留，关键词 pagination、layout、anchor 依次出现。 1234567890阅读不是赛跑，不必急着翻到最后；每一屏都值得慢慢读完。A bounded measurement layer keeps at most four thousand character nodes at any moment.
+测量层的字符节点有上限，用过的节点及时释放，已算出的屏界却仍然保留。大字排版让老年读者也能轻松辨认，行距舒展，段落之间留出呼吸的空隙。图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声，编号 2026 与页码 037 也混在其中。
+Mixed Chinese and English text wraps by characters for CJK and by words for Latin.
+Good software disappears into the activity it supports; here the activity is reading.The quick brown fox jumps over the lazy dog while the reader turns the page. numbers 42按需分页意味着打开长稿时只测量眼前一屏所需的段落，首屏不再等待全文。领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文，reading 与 typography 同在一行。
+纸书换页标记嵌在正文流中，一屏可以跨过两个纸书页，标记照常出现（参见第 12 章，figure-3 与 table_2）。大字排版让老年读者也能轻松辨认，行距舒展，段落之间留出呼吸的空隙（参见第 12 章，figure-3 与 table_2）。 99.9%清晨的阳光透过窗棂落在摊开的书页上，字迹在柔光里显得格外清晰。
+Mixed Chinese and English text wraps by characters for CJK and by words for Latin.Pagination on demand measures only the paragraphs needed for the current screen.
+p36
+She marked the printed page with a small ribbon and returned to the same sentence tomorrow. numbers 42
+大字排版让老年读者也能轻松辨认，行距舒展，段落之间留出呼吸的空隙。 numbers 42她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方，编号 2026 与页码 037 也混在其中。 numbers 42Every screen interval is half-open: the next screen starts exactly where the previous one ends.
+A very long word such as pneumonoultramicroscopicsilicovolcanoconiosis breaks instead of overflowing.改大字号之后，原来屏幕的第一个字依旧留在新屏之内，新屏从它所在行的行首开始。大字排版让老年读者也能轻松辨认，行距舒展，段落之间留出呼吸的空隙。
+In a quiet library, the only sound was the soft rustle of pages being turned. OCR—校对阅读不是赛跑，不必急着翻到最后；每一屏都值得慢慢读完（参见第 12 章，figure-3 与 table_2）。
+A very long word such as pneumonoultramicroscopicsilicovolcanoconiosis breaks instead of overflowing.测量层的字符节点有上限，用过的节点及时释放，已算出的屏界却仍然保留。远处的钟声敲了七下，读者合上书，却还记得最后一行句子的节奏。中文按字符断行，英文按单词断行，两种规则在同一段落里同时生效。
+
+风从半开的窗户吹进来，吹动桌角的稿纸，也吹动了阅读者的思绪，reading 与 typography 同在一行。
+Resize the window or change the font size and the book is re-paginated around the anchor.The chapter ended with a quiet sentence about reading together aloud.
+风从半开的窗户吹进来，吹动桌角的稿纸，也吹动了阅读者的思绪（参见第 12 章，figure-3 与 table_2）。
+Readers of all ages benefit from large type and generous spacing on a small screen.排版引擎根据阅读区的实际宽高连续分屏，窗口一变，所有屏界都可以重算。 v2.1.0Readers of all ages benefit from large type and generous spacing on a small screen.他习惯用铅笔在页边写下疑问，多年以后那些疑问比正文更能唤起记忆。
+[page 37]
+中文按字符断行，英文按单词断行，两种规则在同一段落里同时生效。
+
+远处的钟声敲了七下，读者合上书，却还记得最后一行句子的节奏（参见第 12 章，figure-3 与 table_2）。他习惯用铅笔在页边写下疑问，多年以后那些疑问比正文更能唤起记忆。
+The quick brown fox jumps over the lazy dog while the reader turns the page.远处的钟声敲了七下，读者合上书，却还记得最后一行句子的节奏。 v2.1.0中文按字符断行，英文按单词断行，两种规则在同一段落里同时生效。
+清晨的阳光透过窗棂落在摊开的书页上，字迹在柔光里显得格外清晰。 OCR—校对
+
+No full-text measurement is required before the first screen can be shown.The quick brown fox jumps over the lazy dog while the reader turns the page.Deterministic layout means that going forward and back reproduces the exact same screen.Readers of all ages benefit from large type and generous spacing on a small screen. numbers 42
+图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声。领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文，编号 2026 与页码 037 也混在其中。
+纸书换页标记嵌在正文流中，一屏可以跨过两个纸书页，标记照常出现。Mixed Chinese and English text wraps by characters for CJK and by words for Latin.The chapter ended with a quiet sentence about reading together aloud.清晨的阳光透过窗棂落在摊开的书页上，字迹在柔光里显得格外清晰。 1234567890
+Good software disappears into the activity it supports; here the activity is reading. 1234567890这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流，编号 2026 与页码 037 也混在其中。The quick brown fox jumps over the lazy dog while the reader turns the page. v2.1.0按需分页意味着打开长稿时只测量眼前一屏所需的段落，首屏不再等待全文（参见第 12 章，figure-3 与 table_2）。
+这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流。No full-text measurement is required before the first screen can be shown. v2.1.0
+
+第38页
+他习惯用铅笔在页边写下疑问，多年以后那些疑问比正文更能唤起记忆。
+Deterministic layout means that going forward and back reproduces the exact same screen. 99.9%When the font grows, the anchor character stays visible and the new screen begins at its line start.领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文，reading 与 typography 同在一行。远处的钟声敲了七下，读者合上书，却还记得最后一行句子的节奏。
+A very long word such as pneumonoultramicroscopicsilicovolcanoconiosis breaks instead of overflowing. numbers 42
+Numbers like 20261202 and symbols like p12 are recognized as printed page markers.The quick brown fox jumps over the lazy dog while the reader turns the page.中文按字符断行，英文按单词断行，两种规则在同一段落里同时生效，reading 与 typography 同在一行。
+Mixed Chinese and English text wraps by characters for CJK and by words for Latin.排版引擎根据阅读区的实际宽高连续分屏，窗口一变，所有屏界都可以重算，reading 与 typography 同在一行。
+When the font grows, the anchor character stays visible and the new screen begins at its line start.
+
+Deterministic layout means that going forward and back reproduces the exact same screen. numbers 42
+技术应当隐身在阅读之后：读者只关心文字，不关心测量了多少节点（参见第 12 章，figure-3 与 table_2）。中文按字符断行，英文按单词断行，两种规则在同一段落里同时生效。改大字号之后，原来屏幕的第一个字依旧留在新屏之内，新屏从它所在行的行首开始，编号 2026 与页码 037 也混在其中。
+
+Deterministic layout means that going forward and back reproduces the exact same screen. OCR—校对图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声，关键词 pagination、layout、anchor 依次出现。旧书的纸张泛黄，带着一点灰尘与油墨混合的气味，那是时间的味道。
+
+【p39】
+The API serves only the sample text; the manuscript never leaves the browser. OCR—校对
+When the font grows, the anchor character stays visible and the new screen begins at its line start.远处的钟声敲了七下，读者合上书，却还记得最后一行句子的节奏（参见第 12 章，figure-3 与 table_2）。图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声，关键词 pagination、layout、anchor 依次出现。
+中文按字符断行，英文按单词断行，两种规则在同一段落里同时生效，reading 与 typography 同在一行。图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声。Good software disappears into the activity it supports; here the activity is reading.
+阅读不是赛跑，不必急着翻到最后；每一屏都值得慢慢读完，关键词 pagination、layout、anchor 依次出现。 1234567890
+风从半开的窗户吹进来，吹动桌角的稿纸，也吹动了阅读者的思绪。旧书的纸张泛黄，带着一点灰尘与油墨混合的气味，那是时间的味道（参见第 12 章，figure-3 与 table_2）。
+
+The chapter ended with a quiet sentence about reading together aloud.
+
+图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声。 numbers 42
+A very long word such as pneumonoultramicroscopicsilicovolcanoconiosis breaks instead of overflowing.她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方，关键词 pagination、layout、anchor 依次出现。排版引擎根据阅读区的实际宽高连续分屏，窗口一变，所有屏界都可以重算。
+
+这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流。
+
+【p40】
+The API serves only the sample text; the manuscript never leaves the browser.清晨的阳光透过窗棂落在摊开的书页上，字迹在柔光里显得格外清晰。A bounded measurement layer keeps at most four thousand character nodes at any moment.
+Good software disappears into the activity it supports; here the activity is reading.他习惯用铅笔在页边写下疑问，多年以后那些疑问比正文更能唤起记忆。图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声。
+Numbers like 20261202 and symbols like p12 are recognized as printed page markers.
+
+Readers of all ages benefit from large type and generous spacing on a small screen. v2.1.0Readers of all ages benefit from large type and generous spacing on a small screen. OCR—校对旧书的纸张泛黄，带着一点灰尘与油墨混合的气味，那是时间的味道。
+Numbers like 20261202 and symbols like p12 are recognized as printed page markers.中文按字符断行，英文按单词断行，两种规则在同一段落里同时生效。前后翻屏的区间首尾相接，既不重复也不遗漏，折返时回到完全相同的那一屏。 99.9%排版引擎根据阅读区的实际宽高连续分屏，窗口一变，所有屏界都可以重算。 OCR—校对
+清晨的阳光透过窗棂落在摊开的书页上，字迹在柔光里显得格外清晰（参见第 12 章，figure-3 与 table_2）。 99.9%The measurement ribbon uses the same width, font and line-height as the visible reading area.风从半开的窗户吹进来，吹动桌角的稿纸，也吹动了阅读者的思绪，reading 与 typography 同在一行。排版引擎根据阅读区的实际宽高连续分屏，窗口一变，所有屏界都可以重算，reading 与 typography 同在一行。
+这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流，编号 2026 与页码 037 也混在其中。 numbers 42Mixed Chinese and English text wraps by characters for CJK and by words for Latin.技术应当隐身在阅读之后：读者只关心文字，不关心测量了多少节点，关键词 pagination、layout、anchor 依次出现。 OCR—校对标点符号与数字同样占用字宽，混排时需要让浏览器处理真实的断行机会。
+她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方。
+阅读不是赛跑，不必急着翻到最后；每一屏都值得慢慢读完。旧书的纸张泛黄，带着一点灰尘与油墨混合的气味，那是时间的味道。The chapter ended with a quiet sentence about reading together aloud.
+第41页
+远处的钟声敲了七下，读者合上书，却还记得最后一行句子的节奏，reading 与 typography 同在一行。
+按需分页意味着打开长稿时只测量眼前一屏所需的段落，首屏不再等待全文，编号 2026 与页码 037 也混在其中。
+
+The chapter ended with a quiet sentence about reading together aloud.
+The chapter ended with a quiet sentence about reading together aloud.
+前后翻屏的区间首尾相接，既不重复也不遗漏，折返时回到完全相同的那一屏，reading 与 typography 同在一行。 99.9%
+A very long word such as pneumonoultramicroscopicsilicovolcanoconiosis breaks instead of overflowing.
+Resize the window or change the font size and the book is re-paginated around the anchor.图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声，关键词 pagination、layout、anchor 依次出现。Typography matters: line height, letter spacing and paragraph gaps all change the screen count.
+标点符号与数字同样占用字宽，混排时需要让浏览器处理真实的断行机会。改大字号之后，原来屏幕的第一个字依旧留在新屏之内，新屏从它所在行的行首开始。
+The API serves only the sample text; the manuscript never leaves the browser. v2.1.0The chapter ended with a quiet sentence about reading together aloud.Typography matters: line height, letter spacing and paragraph gaps all change the screen count. 99.9%这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流。
+p42
+这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流（参见第 12 章，figure-3 与 table_2）。Readers of all ages benefit from large type and generous spacing on a small screen.
+
+图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声。
+大字排版让老年读者也能轻松辨认，行距舒展，段落之间留出呼吸的空隙，关键词 pagination、layout、anchor 依次出现。 numbers 42阅读不是赛跑，不必急着翻到最后；每一屏都值得慢慢读完，reading 与 typography 同在一行。 99.9%
+
+She marked the printed page with a small ribbon and returned to the same sentence tomorrow.风从半开的窗户吹进来，吹动桌角的稿纸，也吹动了阅读者的思绪。
+她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方，编号 2026 与页码 037 也混在其中。No full-text measurement is required before the first screen can be shown.
+这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流，关键词 pagination、layout、anchor 依次出现。按需分页意味着打开长稿时只测量眼前一屏所需的段落，首屏不再等待全文，编号 2026 与页码 037 也混在其中。The measurement ribbon uses the same width, font and line-height as the visible reading area.他习惯用铅笔在页边写下疑问，多年以后那些疑问比正文更能唤起记忆。
+Every screen interval is half-open: the next screen starts exactly where the previous one ends.Every screen interval is half-open: the next screen starts exactly where the previous one ends.测量层的字符节点有上限，用过的节点及时释放，已算出的屏界却仍然保留。
+改大字号之后，原来屏幕的第一个字依旧留在新屏之内，新屏从它所在行的行首开始。她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方。Resize the window or change the font size and the book is re-paginated around the anchor.Readers of all ages benefit from large type and generous spacing on a small screen.
+
+图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声。技术应当隐身在阅读之后：读者只关心文字，不关心测量了多少节点。 numbers 42The morning light crossed the long wooden table and rested on an open book.
+
+第43页
+风从半开的窗户吹进来，吹动桌角的稿纸，也吹动了阅读者的思绪。
+Every screen interval is half-open: the next screen starts exactly where the previous one ends.No full-text measurement is required before the first screen can be shown. numbers 42
+大字排版让老年读者也能轻松辨认，行距舒展，段落之间留出呼吸的空隙。A bounded measurement layer keeps at most four thousand character nodes at any moment.纸书换页标记嵌在正文流中，一屏可以跨过两个纸书页，标记照常出现，关键词 pagination、layout、anchor 依次出现。
+No full-text measurement is required before the first screen can be shown.技术应当隐身在阅读之后：读者只关心文字，不关心测量了多少节点。
+The measurement ribbon uses the same width, font and line-height as the visible reading area. 99.9%Mixed Chinese and English text wraps by characters for CJK and by words for Latin.She marked the printed page with a small ribbon and returned to the same sentence tomorrow.
+The quick brown fox jumps over the lazy dog while the reader turns the page. v2.1.0She marked the printed page with a small ribbon and returned to the same sentence tomorrow.When the font grows, the anchor character stays visible and the new screen begins at its line start.Deterministic layout means that going forward and back reproduces the exact same screen.
+
+远处的钟声敲了七下，读者合上书，却还记得最后一行句子的节奏。Mixed Chinese and English text wraps by characters for CJK and by words for Latin.The morning light crossed the long wooden table and rested on an open book.前后翻屏的区间首尾相接，既不重复也不遗漏，折返时回到完全相同的那一屏，reading 与 typography 同在一行。
+
+标点符号与数字同样占用字宽，混排时需要让浏览器处理真实的断行机会。 99.9%A very long word such as pneumonoultramicroscopicsilicovolcanoconiosis breaks instead of overflowing.No full-text measurement is required before the first screen can be shown. 99.9%她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方。
+The API serves only the sample text; the manuscript never leaves the browser.She marked the printed page with a small ribbon and returned to the same sentence tomorrow.
+[p44]
+图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声，编号 2026 与页码 037 也混在其中。前后翻屏的区间首尾相接，既不重复也不遗漏，折返时回到完全相同的那一屏。 OCR—校对The quick brown fox jumps over the lazy dog while the reader turns the page.
+Typography matters: line height, letter spacing and paragraph gaps all change the screen count. numbers 42Numbers like 20261202 and symbols like p12 are recognized as printed page markers. numbers 42
+She marked the printed page with a small ribbon and returned to the same sentence tomorrow.阅读不是赛跑，不必急着翻到最后；每一屏都值得慢慢读完，编号 2026 与页码 037 也混在其中。
+Deterministic layout means that going forward and back reproduces the exact same screen.
+图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声。 OCR—校对
+技术应当隐身在阅读之后：读者只关心文字，不关心测量了多少节点，关键词 pagination、layout、anchor 依次出现。In a quiet library, the only sound was the soft rustle of pages being turned.When the font grows, the anchor character stays visible and the new screen begins at its line start. 1234567890改大字号之后，原来屏幕的第一个字依旧留在新屏之内，新屏从它所在行的行首开始。
+图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声。The API serves only the sample text; the manuscript never leaves the browser.The quick brown fox jumps over the lazy dog while the reader turns the page.旧书的纸张泛黄，带着一点灰尘与油墨混合的气味，那是时间的味道，关键词 pagination、layout、anchor 依次出现。
+清晨的阳光透过窗棂落在摊开的书页上，字迹在柔光里显得格外清晰。前后翻屏的区间首尾相接，既不重复也不遗漏，折返时回到完全相同的那一屏，关键词 pagination、layout、anchor 依次出现。纸书换页标记嵌在正文流中，一屏可以跨过两个纸书页，标记照常出现（参见第 12 章，figure-3 与 table_2）。
+领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文。领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文，关键词 pagination、layout、anchor 依次出现。Readers of all ages benefit from large type and generous spacing on a small screen.
+
+[45]
+The quick brown fox jumps over the lazy dog while the reader turns the page. 1234567890Deterministic layout means that going forward and back reproduces the exact same screen.
+纸书换页标记嵌在正文流中，一屏可以跨过两个纸书页，标记照常出现（参见第 12 章，figure-3 与 table_2）。The quick brown fox jumps over the lazy dog while the reader turns the page.领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文。
+The API serves only the sample text; the manuscript never leaves the browser.Mixed Chinese and English text wraps by characters for CJK and by words for Latin.Numbers like 20261202 and symbols like p12 are recognized as printed page markers.纸书换页标记嵌在正文流中，一屏可以跨过两个纸书页，标记照常出现。 numbers 42
+A very long word such as pneumonoultramicroscopicsilicovolcanoconiosis breaks instead of overflowing.改大字号之后，原来屏幕的第一个字依旧留在新屏之内，新屏从它所在行的行首开始（参见第 12 章，figure-3 与 table_2）。Readers of all ages benefit from large type and generous spacing on a small screen.
+
+The measurement ribbon uses the same width, font and line-height as the visible reading area. v2.1.0
+The measurement ribbon uses the same width, font and line-height as the visible reading area.领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文。
+测量层的字符节点有上限，用过的节点及时释放，已算出的屏界却仍然保留（参见第 12 章，figure-3 与 table_2）。 1234567890
+中文按字符断行，英文按单词断行，两种规则在同一段落里同时生效，编号 2026 与页码 037 也混在其中。他习惯用铅笔在页边写下疑问，多年以后那些疑问比正文更能唤起记忆。 1234567890The morning light crossed the long wooden table and rested on an open book. 1234567890The chapter ended with a quiet sentence about reading together aloud.
+
+Every screen interval is half-open: the next screen starts exactly where the previous one ends.
+[46]
+大字排版让老年读者也能轻松辨认，行距舒展，段落之间留出呼吸的空隙。
+Pagination on demand measures only the paragraphs needed for the current screen. 99.9%
+阅读不是赛跑，不必急着翻到最后；每一屏都值得慢慢读完。
+The chapter ended with a quiet sentence about reading together aloud.领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文。Deterministic layout means that going forward and back reproduces the exact same screen.她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方。
+The measurement ribbon uses the same width, font and line-height as the visible reading area.
+The measurement ribbon uses the same width, font and line-height as the visible reading area.阅读不是赛跑，不必急着翻到最后；每一屏都值得慢慢读完（参见第 12 章，figure-3 与 table_2）。前后翻屏的区间首尾相接，既不重复也不遗漏，折返时回到完全相同的那一屏。A bounded measurement layer keeps at most four thousand character nodes at any moment.
+大字排版让老年读者也能轻松辨认，行距舒展，段落之间留出呼吸的空隙。纸书换页标记嵌在正文流中，一屏可以跨过两个纸书页，标记照常出现，关键词 pagination、layout、anchor 依次出现。
+Every screen interval is half-open: the next screen starts exactly where the previous one ends.A bounded measurement layer keeps at most four thousand character nodes at any moment.领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文。
+图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声。 1234567890Every screen interval is half-open: the next screen starts exactly where the previous one ends.
+【47】
+标点符号与数字同样占用字宽，混排时需要让浏览器处理真实的断行机会，关键词 pagination、layout、anchor 依次出现。 OCR—校对远处的钟声敲了七下，读者合上书，却还记得最后一行句子的节奏，编号 2026 与页码 037 也混在其中。 1234567890
+技术应当隐身在阅读之后：读者只关心文字，不关心测量了多少节点。 numbers 42Resize the window or change the font size and the book is re-paginated around the anchor.
+Typography matters: line height, letter spacing and paragraph gaps all change the screen count. 99.9%旧书的纸张泛黄，带着一点灰尘与油墨混合的气味，那是时间的味道。 1234567890The morning light crossed the long wooden table and rested on an open book.The API serves only the sample text; the manuscript never leaves the browser.
+Good software disappears into the activity it supports; here the activity is reading.
+Mixed Chinese and English text wraps by characters for CJK and by words for Latin.他习惯用铅笔在页边写下疑问，多年以后那些疑问比正文更能唤起记忆（参见第 12 章，figure-3 与 table_2）。
+Every screen interval is half-open: the next screen starts exactly where the previous one ends.她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方。风从半开的窗户吹进来，吹动桌角的稿纸，也吹动了阅读者的思绪，关键词 pagination、layout、anchor 依次出现。图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声。
+阅读不是赛跑，不必急着翻到最后；每一屏都值得慢慢读完。这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流。 numbers 42
+中文按字符断行，英文按单词断行，两种规则在同一段落里同时生效，reading 与 typography 同在一行。Deterministic layout means that going forward and back reproduces the exact same screen.
+The morning light crossed the long wooden table and rested on an open book.排版引擎根据阅读区的实际宽高连续分屏，窗口一变，所有屏界都可以重算。阅读不是赛跑，不必急着翻到最后；每一屏都值得慢慢读完，关键词 pagination、layout、anchor 依次出现。大字排版让老年读者也能轻松辨认，行距舒展，段落之间留出呼吸的空隙（参见第 12 章，figure-3 与 table_2）。
+[page 48]
+When the font grows, the anchor character stays visible and the new screen begins at its line start.
+Mixed Chinese and English text wraps by characters for CJK and by words for Latin. 99.9%测量层的字符节点有上限，用过的节点及时释放，已算出的屏界却仍然保留。改大字号之后，原来屏幕的第一个字依旧留在新屏之内，新屏从它所在行的行首开始。大字排版让老年读者也能轻松辨认，行距舒展，段落之间留出呼吸的空隙。
+大字排版让老年读者也能轻松辨认，行距舒展，段落之间留出呼吸的空隙，reading 与 typography 同在一行。风从半开的窗户吹进来，吹动桌角的稿纸，也吹动了阅读者的思绪。他习惯用铅笔在页边写下疑问，多年以后那些疑问比正文更能唤起记忆。
+大字排版让老年读者也能轻松辨认，行距舒展，段落之间留出呼吸的空隙。 numbers 42
+这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流。 99.9%测量层的字符节点有上限，用过的节点及时释放，已算出的屏界却仍然保留（参见第 12 章，figure-3 与 table_2）。 99.9%前后翻屏的区间首尾相接，既不重复也不遗漏，折返时回到完全相同的那一屏（参见第 12 章，figure-3 与 table_2）。The measurement ribbon uses the same width, font and line-height as the visible reading area.
+旧书的纸张泛黄，带着一点灰尘与油墨混合的气味，那是时间的味道。
+The chapter ended with a quiet sentence about reading together aloud.The API serves only the sample text; the manuscript never leaves the browser.清晨的阳光透过窗棂落在摊开的书页上，字迹在柔光里显得格外清晰。
+
+A bounded measurement layer keeps at most four thousand character nodes at any moment.这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流。清晨的阳光透过窗棂落在摊开的书页上，字迹在柔光里显得格外清晰（参见第 12 章，figure-3 与 table_2）。Deterministic layout means that going forward and back reproduces the exact same screen.
+Typography matters: line height, letter spacing and paragraph gaps all change the screen count. v2.1.0中文按字符断行，英文按单词断行，两种规则在同一段落里同时生效，reading 与 typography 同在一行。
+[49]
+她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方。The quick brown fox jumps over the lazy dog while the reader turns the page.她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方。标点符号与数字同样占用字宽，混排时需要让浏览器处理真实的断行机会（参见第 12 章，figure-3 与 table_2）。
+清晨的阳光透过窗棂落在摊开的书页上，字迹在柔光里显得格外清晰（参见第 12 章，figure-3 与 table_2）。大字排版让老年读者也能轻松辨认，行距舒展，段落之间留出呼吸的空隙。Numbers like 20261202 and symbols like p12 are recognized as printed page markers.
+旧书的纸张泛黄，带着一点灰尘与油墨混合的气味，那是时间的味道。
+技术应当隐身在阅读之后：读者只关心文字，不关心测量了多少节点（参见第 12 章，figure-3 与 table_2）。 99.9%Every screen interval is half-open: the next screen starts exactly where the previous one ends. 99.9%领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文。 1234567890The measurement ribbon uses the same width, font and line-height as the visible reading area.
+前后翻屏的区间首尾相接，既不重复也不遗漏，折返时回到完全相同的那一屏。 numbers 42阅读不是赛跑，不必急着翻到最后；每一屏都值得慢慢读完。The API serves only the sample text; the manuscript never leaves the browser. OCR—校对
+
+技术应当隐身在阅读之后：读者只关心文字，不关心测量了多少节点。Every screen interval is half-open: the next screen starts exactly where the previous one ends.
+She marked the printed page with a small ribbon and returned to the same sentence tomorrow.Mixed Chinese and English text wraps by characters for CJK and by words for Latin.
+按需分页意味着打开长稿时只测量眼前一屏所需的段落，首屏不再等待全文（参见第 12 章，figure-3 与 table_2）。大字排版让老年读者也能轻松辨认，行距舒展，段落之间留出呼吸的空隙。前后翻屏的区间首尾相接，既不重复也不遗漏，折返时回到完全相同的那一屏。
+风从半开的窗户吹进来，吹动桌角的稿纸，也吹动了阅读者的思绪（参见第 12 章，figure-3 与 table_2）。纸书换页标记嵌在正文流中，一屏可以跨过两个纸书页，标记照常出现。中文按字符断行，英文按单词断行，两种规则在同一段落里同时生效。A bounded measurement layer keeps at most four thousand character nodes at any moment. v2.1.0
+【50】
+阅读不是赛跑，不必急着翻到最后；每一屏都值得慢慢读完。
+改大字号之后，原来屏幕的第一个字依旧留在新屏之内，新屏从它所在行的行首开始。
+排版引擎根据阅读区的实际宽高连续分屏，窗口一变，所有屏界都可以重算。
+前后翻屏的区间首尾相接，既不重复也不遗漏，折返时回到完全相同的那一屏。Resize the window or change the font size and the book is re-paginated around the anchor. numbers 42图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声。The chapter ended with a quiet sentence about reading together aloud.
+阅读不是赛跑，不必急着翻到最后；每一屏都值得慢慢读完。改大字号之后，原来屏幕的第一个字依旧留在新屏之内，新屏从它所在行的行首开始（参见第 12 章，figure-3 与 table_2）。Every screen interval is half-open: the next screen starts exactly where the previous one ends.
+风从半开的窗户吹进来，吹动桌角的稿纸，也吹动了阅读者的思绪。 v2.1.0The measurement ribbon uses the same width, font and line-height as the visible reading area.
+标点符号与数字同样占用字宽，混排时需要让浏览器处理真实的断行机会。 1234567890
+A very long word such as pneumonoultramicroscopicsilicovolcanoconiosis breaks instead of overflowing. v2.1.0测量层的字符节点有上限，用过的节点及时释放，已算出的屏界却仍然保留。 1234567890
+这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流，关键词 pagination、layout、anchor 依次出现。Every screen interval is half-open: the next screen starts exactly where the previous one ends.纸书换页标记嵌在正文流中，一屏可以跨过两个纸书页，标记照常出现，编号 2026 与页码 037 也混在其中。
+【51】
+这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流，编号 2026 与页码 037 也混在其中。Deterministic layout means that going forward and back reproduces the exact same screen.Every screen interval is half-open: the next screen starts exactly where the previous one ends.
+风从半开的窗户吹进来，吹动桌角的稿纸，也吹动了阅读者的思绪。
+Mixed Chinese and English text wraps by characters for CJK and by words for Latin.领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文，reading 与 typography 同在一行。 99.9%前后翻屏的区间首尾相接，既不重复也不遗漏，折返时回到完全相同的那一屏。Every screen interval is half-open: the next screen starts exactly where the previous one ends.
+测量层的字符节点有上限，用过的节点及时释放，已算出的屏界却仍然保留。 v2.1.0纸书换页标记嵌在正文流中，一屏可以跨过两个纸书页，标记照常出现。按需分页意味着打开长稿时只测量眼前一屏所需的段落，首屏不再等待全文，reading 与 typography 同在一行。图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声。
+
+他习惯用铅笔在页边写下疑问，多年以后那些疑问比正文更能唤起记忆。 v2.1.0测量层的字符节点有上限，用过的节点及时释放，已算出的屏界却仍然保留。Good software disappears into the activity it supports; here the activity is reading. 1234567890
+Resize the window or change the font size and the book is re-paginated around the anchor.前后翻屏的区间首尾相接，既不重复也不遗漏，折返时回到完全相同的那一屏（参见第 12 章，figure-3 与 table_2）。The chapter ended with a quiet sentence about reading together aloud.
+Good software disappears into the activity it supports; here the activity is reading.
+中文按字符断行，英文按单词断行，两种规则在同一段落里同时生效。A bounded measurement layer keeps at most four thousand character nodes at any moment.No full-text measurement is required before the first screen can be shown.
+Readers of all ages benefit from large type and generous spacing on a small screen.她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方。The measurement ribbon uses the same width, font and line-height as the visible reading area.领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文，关键词 pagination、layout、anchor 依次出现。
+p52
+A very long word such as pneumonoultramicroscopicsilicovolcanoconiosis breaks instead of overflowing.
+测量层的字符节点有上限，用过的节点及时释放，已算出的屏界却仍然保留。清晨的阳光透过窗棂落在摊开的书页上，字迹在柔光里显得格外清晰，编号 2026 与页码 037 也混在其中。When the font grows, the anchor character stays visible and the new screen begins at its line start. OCR—校对
+
+She marked the printed page with a small ribbon and returned to the same sentence tomorrow.阅读不是赛跑，不必急着翻到最后；每一屏都值得慢慢读完。When the font grows, the anchor character stays visible and the new screen begins at its line start.
+Numbers like 20261202 and symbols like p12 are recognized as printed page markers.中文按字符断行，英文按单词断行，两种规则在同一段落里同时生效。
+纸书换页标记嵌在正文流中，一屏可以跨过两个纸书页，标记照常出现。The measurement ribbon uses the same width, font and line-height as the visible reading area. numbers 42
+
+Typography matters: line height, letter spacing and paragraph gaps all change the screen count.技术应当隐身在阅读之后：读者只关心文字，不关心测量了多少节点，关键词 pagination、layout、anchor 依次出现。The measurement ribbon uses the same width, font and line-height as the visible reading area.
+The API serves only the sample text; the manuscript never leaves the browser.阅读不是赛跑，不必急着翻到最后；每一屏都值得慢慢读完。
+
+Typography matters: line height, letter spacing and paragraph gaps all change the screen count.领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文，关键词 pagination、layout、anchor 依次出现。
+大字排版让老年读者也能轻松辨认，行距舒展，段落之间留出呼吸的空隙。旧书的纸张泛黄，带着一点灰尘与油墨混合的气味，那是时间的味道。 v2.1.0排版引擎根据阅读区的实际宽高连续分屏，窗口一变，所有屏界都可以重算。 v2.1.0测量层的字符节点有上限，用过的节点及时释放，已算出的屏界却仍然保留。
+[p53]
+Numbers like 20261202 and symbols like p12 are recognized as printed page markers.这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流。
+技术应当隐身在阅读之后：读者只关心文字，不关心测量了多少节点。The chapter ended with a quiet sentence about reading together aloud.
+
+In a quiet library, the only sound was the soft rustle of pages being turned.
+No full-text measurement is required before the first screen can be shown.
+
+阅读不是赛跑，不必急着翻到最后；每一屏都值得慢慢读完，reading 与 typography 同在一行。The chapter ended with a quiet sentence about reading together aloud. 1234567890She marked the printed page with a small ribbon and returned to the same sentence tomorrow.Deterministic layout means that going forward and back reproduces the exact same screen.
+Good software disappears into the activity it supports; here the activity is reading.
+排版引擎根据阅读区的实际宽高连续分屏，窗口一变，所有屏界都可以重算。Every screen interval is half-open: the next screen starts exactly where the previous one ends.前后翻屏的区间首尾相接，既不重复也不遗漏，折返时回到完全相同的那一屏。
+领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文。 99.9%图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声。她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方（参见第 12 章，figure-3 与 table_2）。
+Readers of all ages benefit from large type and generous spacing on a small screen.测量层的字符节点有上限，用过的节点及时释放，已算出的屏界却仍然保留。Readers of all ages benefit from large type and generous spacing on a small screen.她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方。
+
+【54】
+改大字号之后，原来屏幕的第一个字依旧留在新屏之内，新屏从它所在行的行首开始。A very long word such as pneumonoultramicroscopicsilicovolcanoconiosis breaks instead of overflowing. v2.1.0Readers of all ages benefit from large type and generous spacing on a small screen.Resize the window or change the font size and the book is re-paginated around the anchor.
+A bounded measurement layer keeps at most four thousand character nodes at any moment.
+领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文。旧书的纸张泛黄，带着一点灰尘与油墨混合的气味，那是时间的味道。 1234567890领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文。
+
+图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声，reading 与 typography 同在一行。 OCR—校对清晨的阳光透过窗棂落在摊开的书页上，字迹在柔光里显得格外清晰（参见第 12 章，figure-3 与 table_2）。
+When the font grows, the anchor character stays visible and the new screen begins at its line start.测量层的字符节点有上限，用过的节点及时释放，已算出的屏界却仍然保留，编号 2026 与页码 037 也混在其中。 99.9%The measurement ribbon uses the same width, font and line-height as the visible reading area.纸书换页标记嵌在正文流中，一屏可以跨过两个纸书页，标记照常出现，reading 与 typography 同在一行。
+她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方，编号 2026 与页码 037 也混在其中。 v2.1.0按需分页意味着打开长稿时只测量眼前一屏所需的段落，首屏不再等待全文，编号 2026 与页码 037 也混在其中。Deterministic layout means that going forward and back reproduces the exact same screen. numbers 42
+纸书换页标记嵌在正文流中，一屏可以跨过两个纸书页，标记照常出现。 OCR—校对图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声（参见第 12 章，figure-3 与 table_2）。技术应当隐身在阅读之后：读者只关心文字，不关心测量了多少节点，关键词 pagination、layout、anchor 依次出现。
+Readers of all ages benefit from large type and generous spacing on a small screen. 99.9%他习惯用铅笔在页边写下疑问，多年以后那些疑问比正文更能唤起记忆。阅读不是赛跑，不必急着翻到最后；每一屏都值得慢慢读完，关键词 pagination、layout、anchor 依次出现。 1234567890No full-text measurement is required before the first screen can be shown.
+The API serves only the sample text; the manuscript never leaves the browser.清晨的阳光透过窗棂落在摊开的书页上，字迹在柔光里显得格外清晰。Deterministic layout means that going forward and back reproduces the exact same screen.技术应当隐身在阅读之后：读者只关心文字，不关心测量了多少节点，reading 与 typography 同在一行。
+第55页
+The morning light crossed the long wooden table and rested on an open book.
+The quick brown fox jumps over the lazy dog while the reader turns the page.
+
+旧书的纸张泛黄，带着一点灰尘与油墨混合的气味，那是时间的味道，编号 2026 与页码 037 也混在其中。
+Deterministic layout means that going forward and back reproduces the exact same screen. 1234567890
+这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流，关键词 pagination、layout、anchor 依次出现。 1234567890When the font grows, the anchor character stays visible and the new screen begins at its line start.Numbers like 20261202 and symbols like p12 are recognized as printed page markers. OCR—校对
+他习惯用铅笔在页边写下疑问，多年以后那些疑问比正文更能唤起记忆，编号 2026 与页码 037 也混在其中。Typography matters: line height, letter spacing and paragraph gaps all change the screen count.纸书换页标记嵌在正文流中，一屏可以跨过两个纸书页，标记照常出现。
+The morning light crossed the long wooden table and rested on an open book.阅读不是赛跑，不必急着翻到最后；每一屏都值得慢慢读完。Numbers like 20261202 and symbols like p12 are recognized as printed page markers.
+
+中文按字符断行，英文按单词断行，两种规则在同一段落里同时生效（参见第 12 章，figure-3 与 table_2）。技术应当隐身在阅读之后：读者只关心文字，不关心测量了多少节点。
+Good software disappears into the activity it supports; here the activity is reading.远处的钟声敲了七下，读者合上书，却还记得最后一行句子的节奏。The API serves only the sample text; the manuscript never leaves the browser.
+【p56】
+改大字号之后，原来屏幕的第一个字依旧留在新屏之内，新屏从它所在行的行首开始，关键词 pagination、layout、anchor 依次出现。前后翻屏的区间首尾相接，既不重复也不遗漏，折返时回到完全相同的那一屏（参见第 12 章，figure-3 与 table_2）。 numbers 42阅读不是赛跑，不必急着翻到最后；每一屏都值得慢慢读完，编号 2026 与页码 037 也混在其中。 1234567890Typography matters: line height, letter spacing and paragraph gaps all change the screen count.
+测量层的字符节点有上限，用过的节点及时释放，已算出的屏界却仍然保留。In a quiet library, the only sound was the soft rustle of pages being turned.她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方（参见第 12 章，figure-3 与 table_2）。
+A very long word such as pneumonoultramicroscopicsilicovolcanoconiosis breaks instead of overflowing.技术应当隐身在阅读之后：读者只关心文字，不关心测量了多少节点，编号 2026 与页码 037 也混在其中。标点符号与数字同样占用字宽，混排时需要让浏览器处理真实的断行机会。She marked the printed page with a small ribbon and returned to the same sentence tomorrow.
+清晨的阳光透过窗棂落在摊开的书页上，字迹在柔光里显得格外清晰。
+远处的钟声敲了七下，读者合上书，却还记得最后一行句子的节奏，关键词 pagination、layout、anchor 依次出现。远处的钟声敲了七下，读者合上书，却还记得最后一行句子的节奏。
+领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文。图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声。
+Readers of all ages benefit from large type and generous spacing on a small screen.
+阅读不是赛跑，不必急着翻到最后；每一屏都值得慢慢读完。Readers of all ages benefit from large type and generous spacing on a small screen.改大字号之后，原来屏幕的第一个字依旧留在新屏之内，新屏从它所在行的行首开始。
+按需分页意味着打开长稿时只测量眼前一屏所需的段落，首屏不再等待全文。 99.9%
+[p57]
+她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方。Typography matters: line height, letter spacing and paragraph gaps all change the screen count.
+Deterministic layout means that going forward and back reproduces the exact same screen.这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流。 v2.1.0No full-text measurement is required before the first screen can be shown. numbers 42
+他习惯用铅笔在页边写下疑问，多年以后那些疑问比正文更能唤起记忆，关键词 pagination、layout、anchor 依次出现。Mixed Chinese and English text wraps by characters for CJK and by words for Latin.
+
+清晨的阳光透过窗棂落在摊开的书页上，字迹在柔光里显得格外清晰，关键词 pagination、layout、anchor 依次出现。 99.9%改大字号之后，原来屏幕的第一个字依旧留在新屏之内，新屏从它所在行的行首开始。
+She marked the printed page with a small ribbon and returned to the same sentence tomorrow.Good software disappears into the activity it supports; here the activity is reading.No full-text measurement is required before the first screen can be shown. v2.1.0改大字号之后，原来屏幕的第一个字依旧留在新屏之内，新屏从它所在行的行首开始。 v2.1.0
+阅读不是赛跑，不必急着翻到最后；每一屏都值得慢慢读完。 99.9%领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文（参见第 12 章，figure-3 与 table_2）。 v2.1.0In a quiet library, the only sound was the soft rustle of pages being turned.按需分页意味着打开长稿时只测量眼前一屏所需的段落，首屏不再等待全文。 v2.1.0
+测量层的字符节点有上限，用过的节点及时释放，已算出的屏界却仍然保留。远处的钟声敲了七下，读者合上书，却还记得最后一行句子的节奏，关键词 pagination、layout、anchor 依次出现。标点符号与数字同样占用字宽，混排时需要让浏览器处理真实的断行机会（参见第 12 章，figure-3 与 table_2）。
+Every screen interval is half-open: the next screen starts exactly where the previous one ends. numbers 42Deterministic layout means that going forward and back reproduces the exact same screen. 99.9%
+
+A bounded measurement layer keeps at most four thousand character nodes at any moment.
+【58】
+测量层的字符节点有上限，用过的节点及时释放，已算出的屏界却仍然保留。技术应当隐身在阅读之后：读者只关心文字，不关心测量了多少节点。Pagination on demand measures only the paragraphs needed for the current screen.她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方，关键词 pagination、layout、anchor 依次出现。
+前后翻屏的区间首尾相接，既不重复也不遗漏，折返时回到完全相同的那一屏。 numbers 42Readers of all ages benefit from large type and generous spacing on a small screen.Resize the window or change the font size and the book is re-paginated around the anchor. 99.9%Good software disappears into the activity it supports; here the activity is reading. OCR—校对
+标点符号与数字同样占用字宽，混排时需要让浏览器处理真实的断行机会。 OCR—校对排版引擎根据阅读区的实际宽高连续分屏，窗口一变，所有屏界都可以重算，关键词 pagination、layout、anchor 依次出现。 OCR—校对排版引擎根据阅读区的实际宽高连续分屏，窗口一变，所有屏界都可以重算，关键词 pagination、layout、anchor 依次出现。测量层的字符节点有上限，用过的节点及时释放，已算出的屏界却仍然保留。
+测量层的字符节点有上限，用过的节点及时释放，已算出的屏界却仍然保留。技术应当隐身在阅读之后：读者只关心文字，不关心测量了多少节点，reading 与 typography 同在一行。 99.9%
+这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流，编号 2026 与页码 037 也混在其中。Good software disappears into the activity it supports; here the activity is reading.Typography matters: line height, letter spacing and paragraph gaps all change the screen count.Typography matters: line height, letter spacing and paragraph gaps all change the screen count.
+领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文。旧书的纸张泛黄，带着一点灰尘与油墨混合的气味，那是时间的味道。
+
+Resize the window or change the font size and the book is re-paginated around the anchor.A very long word such as pneumonoultramicroscopicsilicovolcanoconiosis breaks instead of overflowing. 99.9%
+Resize the window or change the font size and the book is re-paginated around the anchor.
+The API serves only the sample text; the manuscript never leaves the browser.中文按字符断行，英文按单词断行，两种规则在同一段落里同时生效，关键词 pagination、layout、anchor 依次出现。按需分页意味着打开长稿时只测量眼前一屏所需的段落，首屏不再等待全文。远处的钟声敲了七下，读者合上书，却还记得最后一行句子的节奏。
+【p59】
+中文按字符断行，英文按单词断行，两种规则在同一段落里同时生效。 v2.1.0When the font grows, the anchor character stays visible and the new screen begins at its line start.The measurement ribbon uses the same width, font and line-height as the visible reading area.风从半开的窗户吹进来，吹动桌角的稿纸，也吹动了阅读者的思绪。
+In a quiet library, the only sound was the soft rustle of pages being turned.旧书的纸张泛黄，带着一点灰尘与油墨混合的气味，那是时间的味道。图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声（参见第 12 章，figure-3 与 table_2）。
+Good software disappears into the activity it supports; here the activity is reading.这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流。
+
+风从半开的窗户吹进来，吹动桌角的稿纸，也吹动了阅读者的思绪。标点符号与数字同样占用字宽，混排时需要让浏览器处理真实的断行机会，关键词 pagination、layout、anchor 依次出现。
+
+他习惯用铅笔在页边写下疑问，多年以后那些疑问比正文更能唤起记忆。她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方。
+Resize the window or change the font size and the book is re-paginated around the anchor.前后翻屏的区间首尾相接，既不重复也不遗漏，折返时回到完全相同的那一屏。
+A very long word such as pneumonoultramicroscopicsilicovolcanoconiosis breaks instead of overflowing.图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声。她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方，编号 2026 与页码 037 也混在其中。
+风从半开的窗户吹进来，吹动桌角的稿纸，也吹动了阅读者的思绪。她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方。 numbers 42
+测量层的字符节点有上限，用过的节点及时释放，已算出的屏界却仍然保留。领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文。 1234567890远处的钟声敲了七下，读者合上书，却还记得最后一行句子的节奏，编号 2026 与页码 037 也混在其中。 OCR—校对
+
+第60页
+大字排版让老年读者也能轻松辨认，行距舒展，段落之间留出呼吸的空隙，reading 与 typography 同在一行。这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流。The measurement ribbon uses the same width, font and line-height as the visible reading area. numbers 42
+
+旧书的纸张泛黄，带着一点灰尘与油墨混合的气味，那是时间的味道。Every screen interval is half-open: the next screen starts exactly where the previous one ends.The morning light crossed the long wooden table and rested on an open book.
+远处的钟声敲了七下，读者合上书，却还记得最后一行句子的节奏（参见第 12 章，figure-3 与 table_2）。Mixed Chinese and English text wraps by characters for CJK and by words for Latin.Good software disappears into the activity it supports; here the activity is reading.Readers of all ages benefit from large type and generous spacing on a small screen.
+这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流，reading 与 typography 同在一行。 numbers 42
+When the font grows, the anchor character stays visible and the new screen begins at its line start. 99.9%Resize the window or change the font size and the book is re-paginated around the anchor.Typography matters: line height, letter spacing and paragraph gaps all change the screen count.排版引擎根据阅读区的实际宽高连续分屏，窗口一变，所有屏界都可以重算。
+
+She marked the printed page with a small ribbon and returned to the same sentence tomorrow. 99.9%
+
+按需分页意味着打开长稿时只测量眼前一屏所需的段落，首屏不再等待全文，关键词 pagination、layout、anchor 依次出现。 v2.1.0Typography matters: line height, letter spacing and paragraph gaps all change the screen count.
+A bounded measurement layer keeps at most four thousand character nodes at any moment.前后翻屏的区间首尾相接，既不重复也不遗漏，折返时回到完全相同的那一屏。Readers of all ages benefit from large type and generous spacing on a small screen.测量层的字符节点有上限，用过的节点及时释放，已算出的屏界却仍然保留。
+排版引擎根据阅读区的实际宽高连续分屏，窗口一变，所有屏界都可以重算，关键词 pagination、layout、anchor 依次出现。旧书的纸张泛黄，带着一点灰尘与油墨混合的气味，那是时间的味道。中文按字符断行，英文按单词断行，两种规则在同一段落里同时生效。
+
+[61]
+远处的钟声敲了七下，读者合上书，却还记得最后一行句子的节奏。
+The morning light crossed the long wooden table and rested on an open book.
+标点符号与数字同样占用字宽，混排时需要让浏览器处理真实的断行机会。The chapter ended with a quiet sentence about reading together aloud.
+前后翻屏的区间首尾相接，既不重复也不遗漏，折返时回到完全相同的那一屏（参见第 12 章，figure-3 与 table_2）。技术应当隐身在阅读之后：读者只关心文字，不关心测量了多少节点。
+旧书的纸张泛黄，带着一点灰尘与油墨混合的气味，那是时间的味道，编号 2026 与页码 037 也混在其中。 99.9%风从半开的窗户吹进来，吹动桌角的稿纸，也吹动了阅读者的思绪。 OCR—校对Resize the window or change the font size and the book is re-paginated around the anchor. OCR—校对技术应当隐身在阅读之后：读者只关心文字，不关心测量了多少节点，关键词 pagination、layout、anchor 依次出现。 99.9%
+大字排版让老年读者也能轻松辨认，行距舒展，段落之间留出呼吸的空隙。
+Good software disappears into the activity it supports; here the activity is reading.
+图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声。这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流，关键词 pagination、layout、anchor 依次出现。
+
+远处的钟声敲了七下，读者合上书，却还记得最后一行句子的节奏。 99.9%纸书换页标记嵌在正文流中，一屏可以跨过两个纸书页，标记照常出现。 numbers 42她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方。领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文。
+[page 62]
+A bounded measurement layer keeps at most four thousand character nodes at any moment.
+他习惯用铅笔在页边写下疑问，多年以后那些疑问比正文更能唤起记忆。这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流。纸书换页标记嵌在正文流中，一屏可以跨过两个纸书页，标记照常出现。A bounded measurement layer keeps at most four thousand character nodes at any moment.
+Numbers like 20261202 and symbols like p12 are recognized as printed page markers.纸书换页标记嵌在正文流中，一屏可以跨过两个纸书页，标记照常出现，关键词 pagination、layout、anchor 依次出现。技术应当隐身在阅读之后：读者只关心文字，不关心测量了多少节点，关键词 pagination、layout、anchor 依次出现。
+
+A bounded measurement layer keeps at most four thousand character nodes at any moment. 99.9%
+改大字号之后，原来屏幕的第一个字依旧留在新屏之内，新屏从它所在行的行首开始，关键词 pagination、layout、anchor 依次出现。 OCR—校对
+他习惯用铅笔在页边写下疑问，多年以后那些疑问比正文更能唤起记忆。 numbers 42The chapter ended with a quiet sentence about reading together aloud. OCR—校对他习惯用铅笔在页边写下疑问，多年以后那些疑问比正文更能唤起记忆。 99.9%Pagination on demand measures only the paragraphs needed for the current screen.
+标点符号与数字同样占用字宽，混排时需要让浏览器处理真实的断行机会（参见第 12 章，figure-3 与 table_2）。Mixed Chinese and English text wraps by characters for CJK and by words for Latin. 99.9%Numbers like 20261202 and symbols like p12 are recognized as printed page markers. OCR—校对The API serves only the sample text; the manuscript never leaves the browser.
+
+纸书换页标记嵌在正文流中，一屏可以跨过两个纸书页，标记照常出现。The quick brown fox jumps over the lazy dog while the reader turns the page. numbers 42
+In a quiet library, the only sound was the soft rustle of pages being turned.旧书的纸张泛黄，带着一点灰尘与油墨混合的气味，那是时间的味道。Good software disappears into the activity it supports; here the activity is reading.
+p63
+风从半开的窗户吹进来，吹动桌角的稿纸，也吹动了阅读者的思绪，reading 与 typography 同在一行。 OCR—校对图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声。 v2.1.0改大字号之后，原来屏幕的第一个字依旧留在新屏之内，新屏从它所在行的行首开始。 OCR—校对
+
+技术应当隐身在阅读之后：读者只关心文字，不关心测量了多少节点。 OCR—校对The chapter ended with a quiet sentence about reading together aloud.Every screen interval is half-open: the next screen starts exactly where the previous one ends.旧书的纸张泛黄，带着一点灰尘与油墨混合的气味，那是时间的味道。
+
+旧书的纸张泛黄，带着一点灰尘与油墨混合的气味，那是时间的味道。 OCR—校对When the font grows, the anchor character stays visible and the new screen begins at its line start.旧书的纸张泛黄，带着一点灰尘与油墨混合的气味，那是时间的味道。
+他习惯用铅笔在页边写下疑问，多年以后那些疑问比正文更能唤起记忆，关键词 pagination、layout、anchor 依次出现。
+The measurement ribbon uses the same width, font and line-height as the visible reading area.Typography matters: line height, letter spacing and paragraph gaps all change the screen count.测量层的字符节点有上限，用过的节点及时释放，已算出的屏界却仍然保留。 OCR—校对Good software disappears into the activity it supports; here the activity is reading. v2.1.0
+她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方，编号 2026 与页码 037 也混在其中。技术应当隐身在阅读之后：读者只关心文字，不关心测量了多少节点。他习惯用铅笔在页边写下疑问，多年以后那些疑问比正文更能唤起记忆。标点符号与数字同样占用字宽，混排时需要让浏览器处理真实的断行机会。
+
+纸书换页标记嵌在正文流中，一屏可以跨过两个纸书页，标记照常出现。
+Pagination on demand measures only the paragraphs needed for the current screen.
+按需分页意味着打开长稿时只测量眼前一屏所需的段落，首屏不再等待全文，reading 与 typography 同在一行。Good software disappears into the activity it supports; here the activity is reading.纸书换页标记嵌在正文流中，一屏可以跨过两个纸书页，标记照常出现。
+[64]
+Typography matters: line height, letter spacing and paragraph gaps all change the screen count.
+The morning light crossed the long wooden table and rested on an open book.
+The quick brown fox jumps over the lazy dog while the reader turns the page.Pagination on demand measures only the paragraphs needed for the current screen. numbers 42Resize the window or change the font size and the book is re-paginated around the anchor.测量层的字符节点有上限，用过的节点及时释放，已算出的屏界却仍然保留。
+按需分页意味着打开长稿时只测量眼前一屏所需的段落，首屏不再等待全文（参见第 12 章，figure-3 与 table_2）。排版引擎根据阅读区的实际宽高连续分屏，窗口一变，所有屏界都可以重算。Readers of all ages benefit from large type and generous spacing on a small screen.按需分页意味着打开长稿时只测量眼前一屏所需的段落，首屏不再等待全文。
+
+A bounded measurement layer keeps at most four thousand character nodes at any moment.In a quiet library, the only sound was the soft rustle of pages being turned.阅读不是赛跑，不必急着翻到最后；每一屏都值得慢慢读完。
+No full-text measurement is required before the first screen can be shown.Pagination on demand measures only the paragraphs needed for the current screen.A very long word such as pneumonoultramicroscopicsilicovolcanoconiosis breaks instead of overflowing. numbers 42旧书的纸张泛黄，带着一点灰尘与油墨混合的气味，那是时间的味道。
+No full-text measurement is required before the first screen can be shown. 99.9%The API serves only the sample text; the manuscript never leaves the browser. numbers 42A very long word such as pneumonoultramicroscopicsilicovolcanoconiosis breaks instead of overflowing.清晨的阳光透过窗棂落在摊开的书页上，字迹在柔光里显得格外清晰。
+中文按字符断行，英文按单词断行，两种规则在同一段落里同时生效。她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方。改大字号之后，原来屏幕的第一个字依旧留在新屏之内，新屏从它所在行的行首开始。这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流（参见第 12 章，figure-3 与 table_2）。
+
+标点符号与数字同样占用字宽，混排时需要让浏览器处理真实的断行机会。Good software disappears into the activity it supports; here the activity is reading.中文按字符断行，英文按单词断行，两种规则在同一段落里同时生效。
+【p65】
+前后翻屏的区间首尾相接，既不重复也不遗漏，折返时回到完全相同的那一屏。A very long word such as pneumonoultramicroscopicsilicovolcanoconiosis breaks instead of overflowing.旧书的纸张泛黄，带着一点灰尘与油墨混合的气味，那是时间的味道。
+大字排版让老年读者也能轻松辨认，行距舒展，段落之间留出呼吸的空隙。纸书换页标记嵌在正文流中，一屏可以跨过两个纸书页，标记照常出现。 v2.1.0领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文。 99.9%
+按需分页意味着打开长稿时只测量眼前一屏所需的段落，首屏不再等待全文。The quick brown fox jumps over the lazy dog while the reader turns the page.When the font grows, the anchor character stays visible and the new screen begins at its line start.
+旧书的纸张泛黄，带着一点灰尘与油墨混合的气味，那是时间的味道。技术应当隐身在阅读之后：读者只关心文字，不关心测量了多少节点。Mixed Chinese and English text wraps by characters for CJK and by words for Latin.
+When the font grows, the anchor character stays visible and the new screen begins at its line start.排版引擎根据阅读区的实际宽高连续分屏，窗口一变，所有屏界都可以重算，关键词 pagination、layout、anchor 依次出现。
+标点符号与数字同样占用字宽，混排时需要让浏览器处理真实的断行机会。
+前后翻屏的区间首尾相接，既不重复也不遗漏，折返时回到完全相同的那一屏（参见第 12 章，figure-3 与 table_2）。
+
+图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声。The measurement ribbon uses the same width, font and line-height as the visible reading area. numbers 42Good software disappears into the activity it supports; here the activity is reading.
+When the font grows, the anchor character stays visible and the new screen begins at its line start.
+
+[p66]
+阅读不是赛跑，不必急着翻到最后；每一屏都值得慢慢读完，reading 与 typography 同在一行。
+风从半开的窗户吹进来，吹动桌角的稿纸，也吹动了阅读者的思绪。风从半开的窗户吹进来，吹动桌角的稿纸，也吹动了阅读者的思绪，关键词 pagination、layout、anchor 依次出现。纸书换页标记嵌在正文流中，一屏可以跨过两个纸书页，标记照常出现。 numbers 42When the font grows, the anchor character stays visible and the new screen begins at its line start. 99.9%
+
+风从半开的窗户吹进来，吹动桌角的稿纸，也吹动了阅读者的思绪。 v2.1.0领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文。The measurement ribbon uses the same width, font and line-height as the visible reading area.No full-text measurement is required before the first screen can be shown.
+
+The quick brown fox jumps over the lazy dog while the reader turns the page.Resize the window or change the font size and the book is re-paginated around the anchor. v2.1.0Readers of all ages benefit from large type and generous spacing on a small screen. numbers 42Every screen interval is half-open: the next screen starts exactly where the previous one ends.
+Numbers like 20261202 and symbols like p12 are recognized as printed page markers.图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声。纸书换页标记嵌在正文流中，一屏可以跨过两个纸书页，标记照常出现。大字排版让老年读者也能轻松辨认，行距舒展，段落之间留出呼吸的空隙。 1234567890
+A bounded measurement layer keeps at most four thousand character nodes at any moment.她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方。Pagination on demand measures only the paragraphs needed for the current screen.
+
+他习惯用铅笔在页边写下疑问，多年以后那些疑问比正文更能唤起记忆。The quick brown fox jumps over the lazy dog while the reader turns the page.纸书换页标记嵌在正文流中，一屏可以跨过两个纸书页，标记照常出现，reading 与 typography 同在一行。
+The chapter ended with a quiet sentence about reading together aloud.
+阅读不是赛跑，不必急着翻到最后；每一屏都值得慢慢读完（参见第 12 章，figure-3 与 table_2）。旧书的纸张泛黄，带着一点灰尘与油墨混合的气味，那是时间的味道。领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文，编号 2026 与页码 037 也混在其中。
+[page 67]
+标点符号与数字同样占用字宽，混排时需要让浏览器处理真实的断行机会（参见第 12 章，figure-3 与 table_2）。标点符号与数字同样占用字宽，混排时需要让浏览器处理真实的断行机会，编号 2026 与页码 037 也混在其中。技术应当隐身在阅读之后：读者只关心文字，不关心测量了多少节点。
+Good software disappears into the activity it supports; here the activity is reading.他习惯用铅笔在页边写下疑问，多年以后那些疑问比正文更能唤起记忆。图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声。
+测量层的字符节点有上限，用过的节点及时释放，已算出的屏界却仍然保留。 numbers 42The morning light crossed the long wooden table and rested on an open book.
+The quick brown fox jumps over the lazy dog while the reader turns the page.
+The quick brown fox jumps over the lazy dog while the reader turns the page.大字排版让老年读者也能轻松辨认，行距舒展，段落之间留出呼吸的空隙。 numbers 42Readers of all ages benefit from large type and generous spacing on a small screen.阅读不是赛跑，不必急着翻到最后；每一屏都值得慢慢读完。
+中文按字符断行，英文按单词断行，两种规则在同一段落里同时生效。Good software disappears into the activity it supports; here the activity is reading.The morning light crossed the long wooden table and rested on an open book.领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文。 OCR—校对
+中文按字符断行，英文按单词断行，两种规则在同一段落里同时生效。中文按字符断行，英文按单词断行，两种规则在同一段落里同时生效。Deterministic layout means that going forward and back reproduces the exact same screen.Deterministic layout means that going forward and back reproduces the exact same screen. OCR—校对
+The morning light crossed the long wooden table and rested on an open book. 1234567890他习惯用铅笔在页边写下疑问，多年以后那些疑问比正文更能唤起记忆。排版引擎根据阅读区的实际宽高连续分屏，窗口一变，所有屏界都可以重算，reading 与 typography 同在一行。
+阅读不是赛跑，不必急着翻到最后；每一屏都值得慢慢读完。Mixed Chinese and English text wraps by characters for CJK and by words for Latin. 1234567890Resize the window or change the font size and the book is re-paginated around the anchor.
+[p68]
+她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方，关键词 pagination、layout、anchor 依次出现。
+这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流。改大字号之后，原来屏幕的第一个字依旧留在新屏之内，新屏从它所在行的行首开始。 OCR—校对
+按需分页意味着打开长稿时只测量眼前一屏所需的段落，首屏不再等待全文。 99.9%
+风从半开的窗户吹进来，吹动桌角的稿纸，也吹动了阅读者的思绪，编号 2026 与页码 037 也混在其中。
+The morning light crossed the long wooden table and rested on an open book.Good software disappears into the activity it supports; here the activity is reading. 1234567890Pagination on demand measures only the paragraphs needed for the current screen.She marked the printed page with a small ribbon and returned to the same sentence tomorrow.
+图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声。 numbers 42Deterministic layout means that going forward and back reproduces the exact same screen.
+排版引擎根据阅读区的实际宽高连续分屏，窗口一变，所有屏界都可以重算，reading 与 typography 同在一行。按需分页意味着打开长稿时只测量眼前一屏所需的段落，首屏不再等待全文。
+她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方，关键词 pagination、layout、anchor 依次出现。远处的钟声敲了七下，读者合上书，却还记得最后一行句子的节奏。 99.9%纸书换页标记嵌在正文流中，一屏可以跨过两个纸书页，标记照常出现，关键词 pagination、layout、anchor 依次出现。大字排版让老年读者也能轻松辨认，行距舒展，段落之间留出呼吸的空隙，reading 与 typography 同在一行。
+按需分页意味着打开长稿时只测量眼前一屏所需的段落，首屏不再等待全文。 OCR—校对按需分页意味着打开长稿时只测量眼前一屏所需的段落，首屏不再等待全文。She marked the printed page with a small ribbon and returned to the same sentence tomorrow. numbers 42
+【69】
+Mixed Chinese and English text wraps by characters for CJK and by words for Latin.Deterministic layout means that going forward and back reproduces the exact same screen.The chapter ended with a quiet sentence about reading together aloud.
+排版引擎根据阅读区的实际宽高连续分屏，窗口一变，所有屏界都可以重算。A very long word such as pneumonoultramicroscopicsilicovolcanoconiosis breaks instead of overflowing.The chapter ended with a quiet sentence about reading together aloud.
+风从半开的窗户吹进来，吹动桌角的稿纸，也吹动了阅读者的思绪，reading 与 typography 同在一行。The chapter ended with a quiet sentence about reading together aloud.标点符号与数字同样占用字宽，混排时需要让浏览器处理真实的断行机会（参见第 12 章，figure-3 与 table_2）。测量层的字符节点有上限，用过的节点及时释放，已算出的屏界却仍然保留。
+排版引擎根据阅读区的实际宽高连续分屏，窗口一变，所有屏界都可以重算。 numbers 42The measurement ribbon uses the same width, font and line-height as the visible reading area. numbers 42清晨的阳光透过窗棂落在摊开的书页上，字迹在柔光里显得格外清晰。 numbers 42
+Numbers like 20261202 and symbols like p12 are recognized as printed page markers. v2.1.0旧书的纸张泛黄，带着一点灰尘与油墨混合的气味，那是时间的味道。
+The quick brown fox jumps over the lazy dog while the reader turns the page.她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方。前后翻屏的区间首尾相接，既不重复也不遗漏，折返时回到完全相同的那一屏，reading 与 typography 同在一行。Pagination on demand measures only the paragraphs needed for the current screen. 99.9%
+
+The morning light crossed the long wooden table and rested on an open book. 1234567890清晨的阳光透过窗棂落在摊开的书页上，字迹在柔光里显得格外清晰。按需分页意味着打开长稿时只测量眼前一屏所需的段落，首屏不再等待全文。Numbers like 20261202 and symbols like p12 are recognized as printed page markers.
+技术应当隐身在阅读之后：读者只关心文字，不关心测量了多少节点（参见第 12 章，figure-3 与 table_2）。他习惯用铅笔在页边写下疑问，多年以后那些疑问比正文更能唤起记忆，关键词 pagination、layout、anchor 依次出现。按需分页意味着打开长稿时只测量眼前一屏所需的段落，首屏不再等待全文，编号 2026 与页码 037 也混在其中。远处的钟声敲了七下，读者合上书，却还记得最后一行句子的节奏。
+Good software disappears into the activity it supports; here the activity is reading.远处的钟声敲了七下，读者合上书，却还记得最后一行句子的节奏。 1234567890
+
+Page 70
+旧书的纸张泛黄，带着一点灰尘与油墨混合的气味，那是时间的味道，reading 与 typography 同在一行。她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方。测量层的字符节点有上限，用过的节点及时释放，已算出的屏界却仍然保留。按需分页意味着打开长稿时只测量眼前一屏所需的段落，首屏不再等待全文。
+图书馆里很安静，只有翻页时纸张相碰的轻响和远处偶尔传来的脚步声（参见第 12 章，figure-3 与 table_2）。Resize the window or change the font size and the book is re-paginated around the anchor.
+这个故事里有书信、有日记、有看似无关的批注，它们最终汇成同一条河流。按需分页意味着打开长稿时只测量眼前一屏所需的段落，首屏不再等待全文。
+风从半开的窗户吹进来，吹动桌角的稿纸，也吹动了阅读者的思绪。技术应当隐身在阅读之后：读者只关心文字，不关心测量了多少节点，关键词 pagination、layout、anchor 依次出现。
+她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方。大字排版让老年读者也能轻松辨认，行距舒展，段落之间留出呼吸的空隙。Typography matters: line height, letter spacing and paragraph gaps all change the screen count.
+Good software disappears into the activity it supports; here the activity is reading.他习惯用铅笔在页边写下疑问，多年以后那些疑问比正文更能唤起记忆。
+旧书的纸张泛黄，带着一点灰尘与油墨混合的气味，那是时间的味道。前后翻屏的区间首尾相接，既不重复也不遗漏，折返时回到完全相同的那一屏（参见第 12 章，figure-3 与 table_2）。
+
+按需分页意味着打开长稿时只测量眼前一屏所需的段落，首屏不再等待全文（参见第 12 章，figure-3 与 table_2）。
+Mixed Chinese and English text wraps by characters for CJK and by words for Latin.The quick brown fox jumps over the lazy dog while the reader turns the page. 99.9%
+
+【p71】
+领读人缓缓念出纸书页码，每个人便从那一页的第一个字开始，不必追赶前文，编号 2026 与页码 037 也混在其中。
+
+Resize the window or change the font size and the book is re-paginated around the anchor.
+
+No full-text measurement is required before the first screen can be shown.旧书的纸张泛黄，带着一点灰尘与油墨混合的气味，那是时间的味道。 99.9%The API serves only the sample text; the manuscript never leaves the browser.When the font grows, the anchor character stays visible and the new screen begins at its line start.
+
+阅读不是赛跑，不必急着翻到最后；每一屏都值得慢慢读完。
+
+她把书签夹在第三十二页，那是一章故事的转折点，也是人物初次相遇的地方，reading 与 typography 同在一行。Pagination on demand measures only the paragraphs needed for the current screen.排版引擎根据阅读区的实际宽高连续分屏，窗口一变，所有屏界都可以重算，reading 与 typography 同在一行。他习惯用铅笔在页边写下疑问，多年以后那些疑问比正文更能唤起记忆。
+The API serves only the sample text; the manuscript never leaves the browser.风从半开的窗户吹进来，吹动桌角的稿纸，也吹动了阅读者的思绪。 numbers 42A bounded measurement layer keeps at most four thousand character nodes at any moment.
+旧书的纸张泛黄，带着一点灰尘与油墨混合的气味，那是时间的味道。阅读不是赛跑，不必急着翻到最后；每一屏都值得慢慢读完。
+Deterministic layout means that going forward and back reproduces the exact same screen.按需分页意味着打开长稿时只测量眼前一屏所需的段落，首屏不再等待全文。标点符号与数字同样占用字宽，混排时需要让浏览器处理真实的断行机会。
+A bounded measurement layer keeps at most four thousand character nodes at any moment.按需分页意味着打开长稿时只测量眼前一屏所需的段落，首屏不再等待全文，reading 与 typography 同在一行。
+清晨的阳光透过窗棂落在摊开的书页上，字迹在柔光里显得格外清晰，关键词 pagination、layout、anchor 依次出现。改大字号之后，原来屏幕的第一个字依旧留在新屏之内，新屏从它所在行的行首开始。标点符号与数字同样占用字宽，混排时需要让浏览器处理真实的断行机会，reading 与 typography 同在一行。 99.9%
+技术应当隐身在阅读之后：读者只关心文字，不关心测量了多少节点，reading 与 typography 同在一行。When the font grows, the anchor character stays visible and the new screen begins at its line start.
+风从半开的窗户吹进来，吹动桌角的稿纸，也吹动了阅读者的思绪，编号 2026 与页码 037 也混在其中。 1234567890Readers of all ages benefit from large type and generous spacing on a small screen.Mixed Chinese and English text wraps by characters for CJK and by words for Latin.Mixed Chinese and English text wraps by characters for CJK and by words for Latin.
+他习惯用铅笔在页边写下疑问，多年以后那些疑问比正文更能唤起记忆。 v2.1.0排版引擎根据阅读区的实际宽高连续分屏，窗口一变，所有屏界都可以重算。 OCR—校对
+When the font grows, the anchor character stays visible and the new screen begins at its line start. 1234567890
+
+第72页
+纸书换页标记嵌在正文流中，一屏可以跨过两个纸书页，标记照常出现。A bounded measurement layer keeps at most four thousand character nodes at any moment.The morning light crossed the long wooden table and rested on an open book.

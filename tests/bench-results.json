@@ -1,0 +1,628 @@
+{
+  "startedAt": "2026-12-02T00:43:46.186Z",
+  "base": "http://127.0.0.1:8000",
+  "fixture": "/workspace/tests/fixtures/long100k.txt",
+  "checks": [
+    {
+      "name": "open renders first screen immediately (page starts at offset 0)",
+      "ok": true,
+      "extra": null
+    },
+    {
+      "name": "open measurement peak ribbon char nodes <= 4000",
+      "ok": true,
+      "extra": 215
+    },
+    {
+      "name": "open action peak <= 4000",
+      "ok": true,
+      "extra": {
+        "name": "open",
+        "ms": 18.1,
+        "paragraphs": 4,
+        "chars": 640,
+        "offMin": 0,
+        "offMax": 640,
+        "peakNodes": 215
+      }
+    },
+    {
+      "name": "ribbon nodes released after measurement (rest count 0)",
+      "ok": true,
+      "extra": 0
+    },
+    {
+      "name": "no node-cap violation ever",
+      "ok": true,
+      "extra": 0
+    },
+    {
+      "name": "first screen does not overflow reading box vertically",
+      "ok": true,
+      "extra": 0
+    },
+    {
+      "name": "first screen does not overflow horizontally",
+      "ok": true,
+      "extra": 0
+    },
+    {
+      "name": "position indicator shows concrete position before total is known",
+      "ok": true,
+      "extra": "当前屏 1｜字 0–425｜0.0%"
+    },
+    {
+      "name": "no page errors after open",
+      "ok": true,
+      "extra": []
+    },
+    {
+      "name": "incremental coordinates match one-shot ribbon pagination (open run)",
+      "ok": true,
+      "extra": {
+        "rawFirstEnd": 425,
+        "engineFirstEnd": 425,
+        "match": true,
+        "H": 724
+      }
+    },
+    {
+      "name": "far jump screen starts exactly at marker offset (reads from page first char)",
+      "ok": true,
+      "extra": {
+        "pageStart": 90604,
+        "target": 90604
+      }
+    },
+    {
+      "name": "rendered far-jump screen begins with the printed page first char",
+      "ok": true,
+      "extra": {
+        "firstChar": "阅",
+        "shownHead": "阅读不是赛跑，不必急着翻"
+      }
+    },
+    {
+      "name": "requested printed-page marker tag is rendered",
+      "ok": true,
+      "extra": null
+    },
+    {
+      "name": "jump measurement range is localized at the far target (no early-text measurement)",
+      "ok": true,
+      "extra": {
+        "name": "jump:p66",
+        "ms": 9.5,
+        "paragraphs": 4,
+        "chars": 535,
+        "offMin": 90604,
+        "offMax": 91139,
+        "peakNodes": 243,
+        "targetOffset": 90604
+      }
+    },
+    {
+      "name": "far-jump action measured <= 4000 char nodes peak",
+      "ok": true,
+      "extra": {
+        "name": "jump:p66",
+        "ms": 9.5,
+        "paragraphs": 4,
+        "chars": 535,
+        "offMin": 90604,
+        "offMax": 91139,
+        "peakNodes": 243,
+        "targetOffset": 90604
+      }
+    },
+    {
+      "name": "far-jump action measured only neighboring paragraphs (<= 6 paragraph builds)",
+      "ok": true,
+      "extra": {
+        "name": "jump:p66",
+        "ms": 9.5,
+        "paragraphs": 4,
+        "chars": 535,
+        "offMin": 90604,
+        "offMax": 91139,
+        "peakNodes": 243,
+        "targetOffset": 90604
+      }
+    },
+    {
+      "name": "far-jump screen fits without vertical overflow",
+      "ok": true,
+      "extra": 0
+    },
+    {
+      "name": "ribbon empty after far jump",
+      "ok": true,
+      "extra": null
+    },
+    {
+      "name": "position line shows current char position after jump",
+      "ok": true,
+      "extra": "当前屏 1｜字 90604–91030｜90.4%"
+    },
+    {
+      "name": "missing printed page leaves the exact same screen",
+      "ok": true,
+      "extra": null
+    },
+    {
+      "name": "missing page shows a 找不到 toast",
+      "ok": true,
+      "extra": "找不到纸书第 99999 页，留在原处"
+    },
+    {
+      "name": "failed jump triggers no measurement action",
+      "ok": true,
+      "extra": {
+        "before": 2,
+        "after": 2
+      }
+    },
+    {
+      "name": "three next clicks moved the ledger forward",
+      "ok": true,
+      "extra": 3
+    },
+    {
+      "name": "three prev clicks restore the exact cached screen signature",
+      "ok": true,
+      "extra": {
+        "rtSig0": "{\"idx\":0,\"page\":{\"start\":90604,\"end\":91030,\"lines\":[{\"para\":695,\"line\":0,\"blank\":false,\"start\":90604,\"end\":90629},{\"para\":695,\"line\":1,\"blank\":false,\"start\":90629,\"end\":90657},{\"para\":696,\"line\":0,\"blank\":false,\"start\":90657,\"end\":90690},{\"para\":696,\"line\":1,\"blank\":false,\"start\":90690,\"end\":90721},{\"para\":696,\"line\":2,\"blank\":false,\"start\":90721,\"end\":90766},{\"para\":696,\"line\":3,\"blank\":false,\"start\":90766,\"end\":90815},{\"para\":696,\"line\":4,\"blank\":false,\"start\":90815,\"end\":90883},{\"para\":696,\"line\":5,\"blank\":false,\"start\":90883,\"end\":90900},{\"para\":697,\"line\":0,\"blank\":true,\"start\":90900,\"end\":90900},{\"para\":698,\"line\":0,\"blank\":false,\"start\":90900,\"end\":90931},{\"para\":698,\"line\":1,\"blank\":false,\"start\":90931,\"end\":90969},{\"para\":698,\"line\":2,\"blank\":false,\"start\":90969,\"end\":91030}]}}",
+        "rtSig1": "{\"idx\":0,\"page\":{\"start\":90604,\"end\":91030,\"lines\":[{\"para\":695,\"line\":0,\"blank\":false,\"start\":90604,\"end\":90629},{\"para\":695,\"line\":1,\"blank\":false,\"start\":90629,\"end\":90657},{\"para\":696,\"line\":0,\"blank\":false,\"start\":90657,\"end\":90690},{\"para\":696,\"line\":1,\"blank\":false,\"start\":90690,\"end\":90721},{\"para\":696,\"line\":2,\"blank\":false,\"start\":90721,\"end\":90766},{\"para\":696,\"line\":3,\"blank\":false,\"start\":90766,\"end\":90815},{\"para\":696,\"line\":4,\"blank\":false,\"start\":90815,\"end\":90883},{\"para\":696,\"line\":5,\"blank\":false,\"start\":90883,\"end\":90900},{\"para\":697,\"line\":0,\"blank\":true,\"start\":90900,\"end\":90900},{\"para\":698,\"line\":0,\"blank\":false,\"start\":90900,\"end\":90931},{\"para\":698,\"line\":1,\"blank\":false,\"start\":90931,\"end\":90969},{\"para\":698,\"line\":2,\"blank\":false,\"start\":90969,\"end\":91030}]}}"
+      }
+    },
+    {
+      "name": "returned screen shows identical text",
+      "ok": true,
+      "extra": null
+    },
+    {
+      "name": "round trip works after forcing ribbon node release",
+      "ok": true,
+      "extra": {
+        "ribbon": 0,
+        "same": true,
+        "sig": "{\"idx\":0,\"page\":{\"start\":90604,\"end\":91030,\"lines\":[{\"para\":695,\"line\":0,\"blank\":false,\"start\":90604,\"end\":90629},{\"para\":695,\"line\":1,\"blank\":false,\"start\":90629,\"end\":90657},{\"para\":696,\"line\":0,\"blank\":false,\"start\":90657,\"end\":90690},{\"para\":696,\"line\":1,\"blank\":false,\"start\":90690,\"end\":90721},{\"para\":696,\"line\":2,\"blank\":false,\"start\":90721,\"end\":90766},{\"para\":696,\"line\":3,\"blank\":false,\"start\":90766,\"end\":90815},{\"para\":696,\"line\":4,\"blank\":false,\"start\":90815,\"end\":90883},{\"para\":696,\"line\":5,\"blank\":false,\"start\":90883,\"end\":90900},{\"para\":697,\"line\":0,\"blank\":true,\"start\":90900,\"end\":90900},{\"para\":698,\"line\":0,\"blank\":false,\"start\":90900,\"end\":90931},{\"para\":698,\"line\":1,\"blank\":false,\"start\":90931,\"end\":90969},{\"para\":698,\"line\":2,\"blank\":false,\"start\":90969,\"end\":91030}]}}"
+      }
+    },
+    {
+      "name": "lazy backward screen is contiguous with the jumped screen (no gap/overlap)",
+      "ok": true,
+      "extra": {
+        "jumpStart": 90604,
+        "prevEnd": 90604,
+        "contiguous": true,
+        "prevStart": 90186,
+        "movedIndex": 0,
+        "chainLen": 5
+      }
+    },
+    {
+      "name": "every screen renders exactly its [start,end) slice",
+      "ok": true,
+      "extra": []
+    },
+    {
+      "name": "concatenation of all screens equals the full 100k text (不重不漏)",
+      "ok": true,
+      "extra": {
+        "concatLen": 100227,
+        "fullLen": 100227
+      }
+    },
+    {
+      "name": "screen intervals tile 0..length without gap/overlap",
+      "ok": true,
+      "extra": {
+        "lastEnd": 100227,
+        "total": 100227
+      }
+    },
+    {
+      "name": "all screens fit vertically (max overflow <= 2px)",
+      "ok": true,
+      "extra": [
+        {
+          "i": 0,
+          "start": 0,
+          "end": 425,
+          "match": true,
+          "overflowY": 0,
+          "overflowX": 0,
+          "lines": 11
+        },
+        {
+          "i": 1,
+          "start": 425,
+          "end": 968,
+          "match": true,
+          "overflowY": 0,
+          "overflowX": 0,
+          "lines": 12
+        },
+        {
+          "i": 2,
+          "start": 968,
+          "end": 1420,
+          "match": true,
+          "overflowY": 0,
+          "overflowX": 0,
+          "lines": 12
+        }
+      ]
+    },
+    {
+      "name": "all screens fit horizontally (max overflow <= 2px)",
+      "ok": true,
+      "extra": 0
+    },
+    {
+      "name": "cumulative ribbon peak never exceeds 4000 across the whole book walk",
+      "ok": true,
+      "extra": {
+        "peakNodes": 362,
+        "capViolations": 0,
+        "builds": 792,
+        "paragraphs": 792,
+        "charsMeasured": 103416
+      }
+    },
+    {
+      "name": "font growth: old first char stays on the new screen",
+      "ok": true,
+      "extra": {
+        "oldFirst": 49677,
+        "pageStart": 49677,
+        "pageEnd": 49843,
+        "anchor": 49677,
+        "oldCharOnScreen": true,
+        "startIsFirstLine": true,
+        "anchorEqualsStart": true,
+        "overflowY": 0,
+        "event": {
+          "name": "reflow",
+          "ms": 4,
+          "paragraphs": 4,
+          "chars": 266,
+          "offMin": 49677,
+          "offMax": 49943,
+          "peakNodes": 144
+        },
+        "size": 44,
+        "pos": "当前屏 1｜字 49677–49843｜49.6%"
+      }
+    },
+    {
+      "name": "font growth: new screen starts at the containing line start and anchor realigns",
+      "ok": true,
+      "extra": {
+        "oldFirst": 49677,
+        "pageStart": 49677,
+        "pageEnd": 49843,
+        "anchor": 49677,
+        "oldCharOnScreen": true,
+        "startIsFirstLine": true,
+        "anchorEqualsStart": true,
+        "overflowY": 0,
+        "event": {
+          "name": "reflow",
+          "ms": 4,
+          "paragraphs": 4,
+          "chars": 266,
+          "offMin": 49677,
+          "offMax": 49943,
+          "peakNodes": 144
+        },
+        "size": 44,
+        "pos": "当前屏 1｜字 49677–49843｜49.6%"
+      }
+    },
+    {
+      "name": "font growth reflow measurement peak <= 4000",
+      "ok": true,
+      "extra": {
+        "name": "reflow",
+        "ms": 4,
+        "paragraphs": 4,
+        "chars": 266,
+        "offMin": 49677,
+        "offMax": 49943,
+        "peakNodes": 144
+      }
+    },
+    {
+      "name": "font growth screen fits",
+      "ok": true,
+      "extra": 0
+    },
+    {
+      "name": "resize: old first char stays on the new screen",
+      "ok": true,
+      "extra": {
+        "oldFirst": 49677,
+        "pageStart": 49677,
+        "pageEnd": 49742,
+        "anchor": 49677,
+        "oldCharOnScreen": true,
+        "startIsFirstLine": true,
+        "anchorEqualsStart": true,
+        "overflowY": 0,
+        "event": {
+          "name": "reflow",
+          "ms": 2.5,
+          "paragraphs": 3,
+          "chars": 122,
+          "offMin": 49677,
+          "offMax": 49799,
+          "peakNodes": 91
+        },
+        "boxH": 524,
+        "pos": "当前屏 1｜字 49677–49742｜49.6%"
+      }
+    },
+    {
+      "name": "resize: new screen starts at the line start and anchor realigns",
+      "ok": true,
+      "extra": {
+        "oldFirst": 49677,
+        "pageStart": 49677,
+        "pageEnd": 49742,
+        "anchor": 49677,
+        "oldCharOnScreen": true,
+        "startIsFirstLine": true,
+        "anchorEqualsStart": true,
+        "overflowY": 0,
+        "event": {
+          "name": "reflow",
+          "ms": 2.5,
+          "paragraphs": 3,
+          "chars": 122,
+          "offMin": 49677,
+          "offMax": 49799,
+          "peakNodes": 91
+        },
+        "boxH": 524,
+        "pos": "当前屏 1｜字 49677–49742｜49.6%"
+      }
+    },
+    {
+      "name": "resize reflow measurement peak <= 4000",
+      "ok": true,
+      "extra": {
+        "name": "reflow",
+        "ms": 2.5,
+        "paragraphs": 3,
+        "chars": 122,
+        "offMin": 49677,
+        "offMax": 49799,
+        "peakNodes": 91
+      }
+    },
+    {
+      "name": "resize screen fits",
+      "ok": true,
+      "extra": 0
+    },
+    {
+      "name": "round trip exact after reflow",
+      "ok": true,
+      "extra": null
+    },
+    {
+      "name": "single >4000-char paragraph never puts >4000 char nodes in the ribbon",
+      "ok": true,
+      "extra": {
+        "paraLen": 11707,
+        "openPeak": 1500,
+        "openChars": 11859,
+        "openParagraphs": 8,
+        "ribbon": 0,
+        "capViolations": 0,
+        "overflowY": 0,
+        "firstStart": 0
+      }
+    },
+    {
+      "name": "chunked long paragraph: full walk covers text exactly and fits",
+      "ok": true,
+      "extra": {
+        "screens": 42,
+        "concatEqual": true,
+        "bad": [],
+        "maxOverflowY": 0,
+        "total": 11728
+      }
+    }
+  ],
+  "phases": {
+    "open": {
+      "timingMs": 27.8,
+      "openEvent": {
+        "name": "open",
+        "ms": 18.1,
+        "paragraphs": 4,
+        "chars": 640,
+        "offMin": 0,
+        "offMax": 640,
+        "peakNodes": 215
+      },
+      "pageStart": 0,
+      "pageEnd": 425,
+      "lines": 11,
+      "ribbonAtRest": 0,
+      "peakNodesAll": 215,
+      "capViolations": 0,
+      "overflowY": 0,
+      "overflowX": 0,
+      "pos": "当前屏 1｜字 0–425｜0.0%"
+    },
+    "equivalenceOpen": {
+      "rawFirstEnd": 425,
+      "engineFirstEnd": 425,
+      "match": true,
+      "H": 724
+    },
+    "farJump": {
+      "target": {
+        "num": 66,
+        "offset": 90604
+      },
+      "event": {
+        "name": "jump:p66",
+        "ms": 9.5,
+        "paragraphs": 4,
+        "chars": 535,
+        "offMin": 90604,
+        "offMax": 91139,
+        "peakNodes": 243,
+        "targetOffset": 90604
+      },
+      "pageStart": 90604,
+      "pageEnd": 91030,
+      "anchor": 90604,
+      "shownHead": "阅读不是赛跑，不必急着翻",
+      "tagPresent": true,
+      "tagFlash": true,
+      "overflowY": 0,
+      "ribbonAtRest": 0,
+      "pos": "当前屏 1｜字 90604–91030｜90.4%"
+    },
+    "roundTrip": {
+      "rtSig0": "{\"idx\":0,\"page\":{\"start\":90604,\"end\":91030,\"lines\":[{\"para\":695,\"line\":0,\"blank\":false,\"start\":90604,\"end\":90629},{\"para\":695,\"line\":1,\"blank\":false,\"start\":90629,\"end\":90657},{\"para\":696,\"line\":0,\"blank\":false,\"start\":90657,\"end\":90690},{\"para\":696,\"line\":1,\"blank\":false,\"start\":90690,\"end\":90721},{\"para\":696,\"line\":2,\"blank\":false,\"start\":90721,\"end\":90766},{\"para\":696,\"line\":3,\"blank\":false,\"start\":90766,\"end\":90815},{\"para\":696,\"line\":4,\"blank\":false,\"start\":90815,\"end\":90883},{\"para\":696,\"line\":5,\"blank\":false,\"start\":90883,\"end\":90900},{\"para\":697,\"line\":0,\"blank\":true,\"start\":90900,\"end\":90900},{\"para\":698,\"line\":0,\"blank\":false,\"start\":90900,\"end\":90931},{\"para\":698,\"line\":1,\"blank\":false,\"start\":90931,\"end\":90969},{\"para\":698,\"line\":2,\"blank\":false,\"start\":90969,\"end\":91030}]}}",
+      "rtSig1": "{\"idx\":0,\"page\":{\"start\":90604,\"end\":91030,\"lines\":[{\"para\":695,\"line\":0,\"blank\":false,\"start\":90604,\"end\":90629},{\"para\":695,\"line\":1,\"blank\":false,\"start\":90629,\"end\":90657},{\"para\":696,\"line\":0,\"blank\":false,\"start\":90657,\"end\":90690},{\"para\":696,\"line\":1,\"blank\":false,\"start\":90690,\"end\":90721},{\"para\":696,\"line\":2,\"blank\":false,\"start\":90721,\"end\":90766},{\"para\":696,\"line\":3,\"blank\":false,\"start\":90766,\"end\":90815},{\"para\":696,\"line\":4,\"blank\":false,\"start\":90815,\"end\":90883},{\"para\":696,\"line\":5,\"blank\":false,\"start\":90883,\"end\":90900},{\"para\":697,\"line\":0,\"blank\":true,\"start\":90900,\"end\":90900},{\"para\":698,\"line\":0,\"blank\":false,\"start\":90900,\"end\":90931},{\"para\":698,\"line\":1,\"blank\":false,\"start\":90931,\"end\":90969},{\"para\":698,\"line\":2,\"blank\":false,\"start\":90969,\"end\":91030}]}}",
+      "exact": true,
+      "afterRelease": {
+        "ribbon": 0,
+        "same": true,
+        "sig": "{\"idx\":0,\"page\":{\"start\":90604,\"end\":91030,\"lines\":[{\"para\":695,\"line\":0,\"blank\":false,\"start\":90604,\"end\":90629},{\"para\":695,\"line\":1,\"blank\":false,\"start\":90629,\"end\":90657},{\"para\":696,\"line\":0,\"blank\":false,\"start\":90657,\"end\":90690},{\"para\":696,\"line\":1,\"blank\":false,\"start\":90690,\"end\":90721},{\"para\":696,\"line\":2,\"blank\":false,\"start\":90721,\"end\":90766},{\"para\":696,\"line\":3,\"blank\":false,\"start\":90766,\"end\":90815},{\"para\":696,\"line\":4,\"blank\":false,\"start\":90815,\"end\":90883},{\"para\":696,\"line\":5,\"blank\":false,\"start\":90883,\"end\":90900},{\"para\":697,\"line\":0,\"blank\":true,\"start\":90900,\"end\":90900},{\"para\":698,\"line\":0,\"blank\":false,\"start\":90900,\"end\":90931},{\"para\":698,\"line\":1,\"blank\":false,\"start\":90931,\"end\":90969},{\"para\":698,\"line\":2,\"blank\":false,\"start\":90969,\"end\":91030}]}}"
+      }
+    },
+    "backwardExpand": {
+      "jumpStart": 90604,
+      "prevEnd": 90604,
+      "contiguous": true,
+      "prevStart": 90186,
+      "movedIndex": 0,
+      "chainLen": 5
+    },
+    "fullWalk": {
+      "screens": 225,
+      "ms": 25277,
+      "concatEqual": true,
+      "concatLen": 100227,
+      "fullLen": 100227,
+      "maxOverflowY": 0,
+      "maxOverflowX": 0,
+      "mismatches": [],
+      "worstOverflow": [
+        {
+          "i": 0,
+          "start": 0,
+          "end": 425,
+          "match": true,
+          "overflowY": 0,
+          "overflowX": 0,
+          "lines": 11
+        },
+        {
+          "i": 1,
+          "start": 425,
+          "end": 968,
+          "match": true,
+          "overflowY": 0,
+          "overflowX": 0,
+          "lines": 12
+        },
+        {
+          "i": 2,
+          "start": 968,
+          "end": 1420,
+          "match": true,
+          "overflowY": 0,
+          "overflowX": 0,
+          "lines": 12
+        }
+      ],
+      "intervalsTiling": true,
+      "lastEnd": 100227,
+      "total": 100227
+    },
+    "statsAfterFullWalk": {
+      "peakNodes": 362,
+      "capViolations": 0,
+      "builds": 792,
+      "paragraphs": 792,
+      "charsMeasured": 103416
+    },
+    "fontReflow": {
+      "oldFirst": 49677,
+      "pageStart": 49677,
+      "pageEnd": 49843,
+      "anchor": 49677,
+      "oldCharOnScreen": true,
+      "startIsFirstLine": true,
+      "anchorEqualsStart": true,
+      "overflowY": 0,
+      "event": {
+        "name": "reflow",
+        "ms": 4,
+        "paragraphs": 4,
+        "chars": 266,
+        "offMin": 49677,
+        "offMax": 49943,
+        "peakNodes": 144
+      },
+      "size": 44,
+      "pos": "当前屏 1｜字 49677–49843｜49.6%"
+    },
+    "resizeReflow": {
+      "oldFirst": 49677,
+      "pageStart": 49677,
+      "pageEnd": 49742,
+      "anchor": 49677,
+      "oldCharOnScreen": true,
+      "startIsFirstLine": true,
+      "anchorEqualsStart": true,
+      "overflowY": 0,
+      "event": {
+        "name": "reflow",
+        "ms": 2.5,
+        "paragraphs": 3,
+        "chars": 122,
+        "offMin": 49677,
+        "offMax": 49799,
+        "peakNodes": 91
+      },
+      "boxH": 524,
+      "pos": "当前屏 1｜字 49677–49742｜49.6%"
+    },
+    "longParagraph": {
+      "paraLen": 11707,
+      "openPeak": 1500,
+      "openChars": 11859,
+      "openParagraphs": 8,
+      "ribbon": 0,
+      "capViolations": 0,
+      "overflowY": 0,
+      "firstStart": 0
+    },
+    "longParagraphWalk": {
+      "screens": 42,
+      "concatEqual": true,
+      "bad": [],
+      "maxOverflowY": 0,
+      "total": 11728
+    }
+  },
+  "pageErrors": [],
+  "summary": {
+    "passed": 44,
+    "failed": 0,
+    "failures": []
+  },
+  "finishedAt": "2026-12-02T00:43:53.279Z"
+}

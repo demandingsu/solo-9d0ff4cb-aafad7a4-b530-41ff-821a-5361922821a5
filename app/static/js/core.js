@@ -182,14 +182,77 @@
     return nums;
   }
 
+  /*
+   * Lazy pagination support.
+   *
+   * The reader measures paragraphs one (small) batch at a time and keeps the
+   * line records in JS; the hidden ribbon never holds the whole manuscript.
+   * These helpers are pure and operate on the already-measured line records.
+   */
+
+  // Index into parsed.paras of the non-blank paragraph that owns `offset`.
+  // Marker offsets are always a content paragraph's first char; offset ==
+  // parsed.length (trailing marker at EOF) maps to the last content paragraph.
+  // Returns -1 when there is no content paragraph.
+  function findParaAtOffset(paras, offset) {
+    var contentIdx = [];
+    for (var i = 0; i < paras.length; i++) {
+      if (!paras[i].blank) contentIdx.push(i);
+    }
+    if (!contentIdx.length) return -1;
+    if (offset >= paras[contentIdx[contentIdx.length - 1]].start +
+        codePoints(paras[contentIdx[contentIdx.length - 1]].text).length) {
+      return contentIdx[contentIdx.length - 1];
+    }
+    var hit = -1;
+    for (var k = 0; k < contentIdx.length; k++) {
+      var pi = contentIdx[k];
+      var p = paras[pi];
+      var end = p.start + codePoints(p.text).length;
+      if (offset >= p.start && offset < end) return pi;
+      if (offset === p.start) hit = pi;
+    }
+    return hit >= 0 ? hit : contentIdx[0];
+  }
+
+  /*
+   * Backward greedy screen: given ordered measured lines with monotonic
+   * top/bottom coordinates and `lastIdx` = the last line that may belong to
+   * the previous screen (the line immediately before the next screen's first
+   * line), walk backwards while the whole run still fits in pageHeight.
+   *
+   * This is the mirror of paginate() and is what lazy "previous screen" uses
+   * when a jump landed mid-book. The first line is always kept (a line taller
+   * than the box still gets its own screen).
+   *
+   * Returns { start, end, firstIdx, lastIdx } over the input line array.
+   */
+  function paginateBackward(lines, lastIdx, pageHeight) {
+    var H = Number(pageHeight) || 0;
+    if (!lines.length) return null;
+    var e = Math.max(0, Math.min(lastIdx, lines.length - 1));
+    var s = e;
+    while (s - 1 >= 0 && lines[e].bottom - lines[s - 1].top <= H) {
+      s--;
+    }
+    return {
+      start: lines[s].start,
+      end: lines[e].end,
+      firstIdx: s,
+      lastIdx: e
+    };
+  }
+
   var api = {
     MARKER_RE: MARKER_RE,
     isMarkerLine: isMarkerLine,
     markerNumber: markerNumber,
     parseInput: parseInput,
     paginate: paginate,
+    paginateBackward: paginateBackward,
     findPageForOffset: findPageForOffset,
     findMarkerOffset: findMarkerOffset,
+    findParaAtOffset: findParaAtOffset,
     printedPagesOnScreen: printedPagesOnScreen,
     codePoints: codePoints
   };

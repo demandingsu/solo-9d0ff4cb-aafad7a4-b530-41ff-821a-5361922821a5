@@ -136,4 +136,55 @@ test('paginate with blank lines: blanks keep an interval and never duplicate cha
   assert.strictEqual(pages[0].end, 6);
 });
 
+/* ---------- lazy helpers ---------- */
+
+test('findParaAtOffset: maps marker offsets and mid-paragraph offsets to the right paragraph', () => {
+  const r = C.parseInput('【p1】\n第一段abc\n\n【p2】\n第二段XYZ');
+  // paras: [p0 content start0 len6? '第一段abc' = 6 code points, blank start6, p2 content start6 '第二段XYZ' len6]
+  const idx0 = C.findParaAtOffset(r.paras, 0);
+  assert.strictEqual(r.paras[idx0].text, '第一段abc');
+  assert.strictEqual(C.findParaAtOffset(r.paras, 3), idx0);
+  const idx2 = C.findParaAtOffset(r.paras, 6); // p2 first char (also blank start)
+  assert.strictEqual(r.paras[idx2].text, '第二段XYZ');
+  assert.strictEqual(C.findParaAtOffset(r.paras, 9), idx2);
+  // EOF offset maps to the last content paragraph
+  assert.strictEqual(C.findParaAtOffset(r.paras, r.length), idx2);
+});
+
+test('paginateBackward: mirror greedy tiles the line range ending at lastIdx', () => {
+  const lines = fakeLines(25, 10); // tops 0,10,... bottoms 10,20,...
+  // H=55: forward pages are [0,5),[5,10),... (5 lines/page)
+  // Previous screen before line index 5 (page [5,10)) must be [0,5).
+  const back = C.paginateBackward(lines, 4, 55); // last line of prev screen is idx 4
+  assert.strictEqual(back.firstIdx, 0);
+  assert.strictEqual(back.lastIdx, 4);
+  assert.strictEqual(back.start, 0);
+  assert.strictEqual(back.end, 5);
+  // Before line index 10 -> screen [5,10)
+  const back2 = C.paginateBackward(lines, 9, 55);
+  assert.deepStrictEqual([back2.start, back2.end], [5, 10]);
+});
+
+test('paginateBackward: a single over-tall line is still returned as its own screen', () => {
+  const lines = [
+    { para: 0, blank: false, start: 0, end: 1, top: 0, bottom: 200 },
+    { para: 1, blank: false, start: 1, end: 2, top: 200, bottom: 210 }
+  ];
+  const back = C.paginateBackward(lines, 0, 50);
+  assert.deepStrictEqual([back.start, back.end, back.firstIdx, back.lastIdx], [0, 1, 0, 0]);
+});
+
+test('incremental forward + backward boundaries agree on a fake geometry stream', () => {
+  const lines = fakeLines(60, 10);
+  const H = 75; // 7 lines per screen under the forward rule (line k bottom = (k+1)*10; 70<=75, 80>)
+  const fwd = C.paginate(lines, H);
+  assert.strictEqual(fwd[0].end, 7);
+  // Build the predecessor chain backward from each page start and check tiling.
+  let cursorLast = fwd[1].start - 1; // line index whose end == fwd[1].start
+  // fakeLines offsets equal line indices, so page start == line index
+  const prev = C.paginateBackward(lines, fwd[1].start - 1, H);
+  assert.strictEqual(prev.end, fwd[1].start);
+  assert.strictEqual(prev.start, fwd[0].start);
+});
+
 console.log('\n' + passed + ' core tests passed');

@@ -182,12 +182,27 @@ button.ghost { background: transparent; }
   margin: 0 0 .55em;
   text-indent: 2em;
 }
+/* A screen slice that continues a paragraph (not its first line) keeps the
+   ribbon's continuation-line metric: no first-line indent. */
+.para.para-cont { text-indent: 0; }
 .para.blank {
   text-indent: 0;
   margin: 0 0 .55em;
   height: 1em;
 }
 .para:last-child { margin-bottom: 0; }
+
+/* Zero-size sentinel kept inside the measurement ribbon so the paragraph
+   under measurement is never the ribbon's :last-child (which would zero its
+   trailing margin and break the vertical rhythm model). */
+.measure-tail {
+  display: block;
+  width: 0;
+  height: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
 
 .ch { white-space: inherit; }
 
@@ -237,6 +252,12 @@ button.ghost { background: transparent; }
   background: #fffdf7;
 }
 .pager-tip { font-size: 12px; color: var(--muted); }
+.measure-stats {
+  font-size: 12px;
+  color: var(--muted);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
 
 /* ---------- toast ---------- */
 .toast {
@@ -257,7 +278,7 @@ button.ghost { background: transparent; }
 .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
 @media (max-width: 720px) {
-  .pager-tip, .printed-info { display: none; }
+  .pager-tip, .printed-info, .measure-stats { display: none; }
   .toolbar { gap: 8px; padding: 0 8px; }
   .brand { font-size: 15px; }
 }

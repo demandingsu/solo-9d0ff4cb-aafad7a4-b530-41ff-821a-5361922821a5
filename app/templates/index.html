@@ -38,6 +38,7 @@
       placeholder="【p1】&#10;第一段正文……&#10;【p2】&#10;第二段正文……"></textarea>
     <div class="panel-actions">
       <button id="btnSample" class="ghost">载入示例文本（中英文混排）</button>
+      <button id="btnLongSample" class="ghost">载入十万字长稿（按需分页）</button>
       <button id="btnLoad" class="primary">开始阅读</button>
     </div>
   </section>
@@ -51,7 +52,8 @@
 
   <footer class="pager">
     <button id="btnPrev">← 上一屏（← / PageUp）</button>
-    <span class="pager-tip">空格 / → 下一屏；翻页正文不重不漏</span>
+    <span class="pager-tip">空格 / → 下一屏；按需分页，翻页正文不重不漏</span>
+    <span id="measureStats" class="measure-stats">按需测量：未载入</span>
     <button id="btnNext">下一屏（→ / 空格）→</button>
   </footer>
 

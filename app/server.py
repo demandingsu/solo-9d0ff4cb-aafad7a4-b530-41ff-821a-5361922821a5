@@ -12,6 +12,7 @@ app = Flask(
 )
 
 SAMPLE_PATH = os.path.join(os.path.dirname(__file__), "sample.txt")
+LONG_SAMPLE_PATH = os.path.join(os.path.dirname(__file__), "long-sample.txt")
 
 
 @app.get("/")
@@ -22,6 +23,14 @@ def index():
 @app.get("/api/sample")
 def sample_text():
     with open(SAMPLE_PATH, "r", encoding="utf-8") as fh:
+        return fh.read(), 200, {"Content-Type": "text/plain; charset=utf-8"}
+
+
+@app.get("/api/long-sample")
+def long_sample_text():
+    """~100k-char mixed CN/EN workload (paragraphs <= 500 chars) for the
+    on-demand pagination demo and benchmarks."""
+    with open(LONG_SAMPLE_PATH, "r", encoding="utf-8") as fh:
         return fh.read(), 200, {"Content-Type": "text/plain; charset=utf-8"}
 
 
